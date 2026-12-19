@@ -30,7 +30,8 @@ async function liveThreads() {
   try {
     const sb = createClient(u, k, { auth: { persistSession: false } });
     const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
-    const { data } = await sb.from('threads').select('id,title,group_id').eq('live', true).eq('live_date', today);
+    const { data } = await sb.from('threads').select('id,title,group_id').eq('live', true).eq('live_date', today)
+      .abortSignal(AbortSignal.timeout(15000));
     return data || [];
   } catch { return []; }
 }
@@ -97,7 +98,7 @@ async function personalNotices() {
   if (!SB || !KEY) return [];
   const since = new Date(Date.now() - 24 * 3600e3).toISOString();
   const r = await fetch(`${SB}/rest/v1/notices?select=id,user_id,title,body,url&pushed=is.false&user_id=not.is.null&created_at=gte.${since}&limit=50`,
-    { headers: { apikey: KEY, Authorization: 'Bearer ' + KEY } });
+    { headers: { apikey: KEY, Authorization: 'Bearer ' + KEY }, signal: AbortSignal.timeout(15000) });
   if (!r.ok) return [];
   return r.json();
 }
@@ -107,9 +108,16 @@ async function markPushed(ids) {
   await fetch(`${SB}/rest/v1/notices?id=in.(${ids.join(',')})`, {
     method: 'PATCH',
     headers: { apikey: KEY, Authorization: 'Bearer ' + KEY, 'Content-Type': 'application/json' },
-    body: JSON.stringify({ pushed: true }),
+    body: JSON.stringify({ pushed: true }), signal: AbortSignal.timeout(15000),
   });
 }
+
+// 1件の送信は10秒で打ち切る（応答しない送信先で全体が止まるのを防ぐ）
+const SEND_TIMEOUT = 10000;
+// 送信全体の持ち時間。これを過ぎたら残りは次回に回す
+const TOTAL_BUDGET = 90000;
+const sendOne = (sub, payload) => webpush.sendNotification(
+  { endpoint: sub.endpoint, keys: sub.keys }, payload, { timeout: SEND_TIMEOUT });
 
 async function main() {
   const priv = process.env.VAPID_PRIVATE_KEY;
@@ -124,22 +132,23 @@ async function main() {
   if (!notis.length && !personal.length) { console.log('送る通知はありません'); return; }
 
   const sb = createClient(process.env.SUPABASE_URL, process.env.SUPABASE_SERVICE_KEY, { auth: { persistSession: false } });
-  const { data: subs } = await sb.from('push_subs').select('endpoint,keys,follow,noti,user_id').limit(2000);
+  const { data: subs } = await sb.from('push_subs').select('endpoint,keys,follow,noti,user_id')
+    .limit(2000).abortSignal(AbortSignal.timeout(15000));
   const blobs = subs || [];
   if (!blobs.length) { console.log(`通知対象 ${notis.length} 件ありますが、購読者がまだいません`); }
 
   webpush.setVapidDetails(SITE.replace(/^https?:\/\//, 'mailto:info@') , VAPID_PUBLIC, priv);
 
-  let ok = 0, gone = 0, personalOk = [];
+  let ok = 0, gone = 0, personalOk = [], stopped = false;
+  const until = Date.now() + TOTAL_BUDGET;
+  try {
   for (const b of blobs) {
+    if (Date.now() > until) { stopped = true; console.log('時間切れのため、残りは次回に送ります'); break; }
     const sub = b;
     // その人あてのお知らせ（フォローされた等）
     for (const n of personal.filter(x => sub.user_id && x.user_id === sub.user_id)) {
       try {
-        await webpush.sendNotification(
-          { endpoint: sub.endpoint, keys: sub.keys },
-          JSON.stringify({ title: n.title, body: n.body, url: n.url || '/#/inbox', tag: 'notice' + n.id }),
-        );
+        await sendOne(sub, JSON.stringify({ title: n.title, body: n.body, url: n.url || '/#/inbox', tag: 'notice' + n.id }));
         ok++; personalOk.push(n.id);
       } catch (e) {
         if (e.statusCode === 404 || e.statusCode === 410) { await sb.from('push_subs').delete().eq('endpoint', sub.endpoint); gone++; break; }
@@ -151,10 +160,7 @@ async function main() {
       if (n.type === 'news' && sub.noti?.news === false) continue;
       if (n.g && sub.follow?.length && !sub.follow.includes(n.g)) continue;   // 推しグループ以外は送らない
       try {
-        await webpush.sendNotification(
-          { endpoint: sub.endpoint, keys: sub.keys },
-          JSON.stringify({ title: n.title, body: n.body, url: n.url, tag: n.type }),
-        );
+        await sendOne(sub, JSON.stringify({ title: n.title, body: n.body, url: n.url, tag: n.type }));
         ok++;
       } catch (e) {
         if (e.statusCode === 404 || e.statusCode === 410) { await sb.from('push_subs').delete().eq('endpoint', sub.endpoint); gone++; break; }
@@ -162,13 +168,17 @@ async function main() {
       }
     }
   }
-
-  // 送れたお知らせには印をつける（届かなかったものは次回また試す）
-  await markPushed([...new Set(personalOk)]);
-  state.sent = [...(state.sent || []), ...notis.map(n => n.id)].slice(-500);
-  state.updated = new Date().toISOString();
-  await writeFile(STATE, JSON.stringify(state, null, 1) + '\n');
-  console.log(`通知 ${notis.length} 種類＋本人あて ${personal.length} 件を ${blobs.length} 人へ送信（成功 ${ok} 件、解除済み ${gone} 件）`);
+  } catch (e) {
+    console.error('送信中にエラーが起きました（記録は残します）:', e.message);
+  } finally {
+    // 途中で止まっても、送った記録は必ず残す（同じ通知が何度も届かないように）
+    try { await markPushed([...new Set(personalOk)]); } catch {}
+    state.sent = [...(state.sent || []), ...notis.map(n => n.id)].slice(-500);
+    state.updated = new Date().toISOString();
+    await writeFile(STATE, JSON.stringify(state, null, 1) + '\n');
+  }
+  console.log(`通知 ${notis.length} 種類＋本人あて ${personal.length} 件を ${blobs.length} 人へ送信`
+    + `（成功 ${ok} 件、解除済み ${gone} 件${stopped ? '、時間切れで中断' : ''}）`);
 }
 
 main().catch(e => { console.error(e); process.exit(1); });

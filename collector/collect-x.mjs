@@ -50,7 +50,11 @@ async function main() {
 
   const res = await fetch(url, { headers: { Authorization: `Bearer ${TOKEN}` } });
   if (res.status === 429) { console.log('Xの利用制限にかかりました。次回に回します'); return; }
-  if (!res.ok) throw new Error(`X API ${res.status}: ${(await res.text()).slice(0, 300)}`);
+  if (res.status === 402) { console.log('::warning::XのAPI残高がありません（402 credits depleted）。Xの取得は見送ります'); return; }
+  if (res.status === 401 || res.status === 403) {
+    console.log(`::warning::Xの認証に失敗しました（${res.status}）。トークンを確認してください`); return;
+  }
+  if (!res.ok) { console.log(`::warning::X API ${res.status}: ${(await res.text()).slice(0, 200)}`); return; }
   const json = await res.json();
   const tweets = json.data || [];
   if (!tweets.length) { console.log('Xの新着はありません'); return; }

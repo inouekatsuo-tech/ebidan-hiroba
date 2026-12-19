@@ -24,6 +24,8 @@ jobs:
       - name: EBiDAN公式サイトから集める
         run: node collector/collect.mjs
       - name: 公式Xの新着を集める（1時間に1回・X_BEARER_TOKEN があるときだけ）
+        continue-on-error: true
+        timeout-minutes: 2
         env:
           X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
           EVENT: ${{ github.event_name }}
@@ -35,6 +37,8 @@ jobs:
           node collector/collect-x.mjs
 
       - name: Xで話題のファン投稿を拾う（1日1回・JST 22時ごろ）
+        continue-on-error: true
+        timeout-minutes: 2
         env:
           X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
           X_BUDGET: '5'
@@ -53,6 +57,8 @@ jobs:
           node collector/collect-fan.mjs
 
       - name: 今日の実況スレを作る
+        continue-on-error: true
+        timeout-minutes: 2
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
@@ -61,6 +67,8 @@ jobs:
           node collector/live-threads.mjs
 
       - name: 今日のお題スレを作る（1日1回・JST 7時台）
+        continue-on-error: true
+        timeout-minutes: 2
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
@@ -72,6 +80,8 @@ jobs:
           node collector/daily-topic.mjs
 
       - name: 通知を送る（鍵があるときだけ）
+        continue-on-error: true
+        timeout-minutes: 3
         env:
           VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
           BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
@@ -82,6 +92,7 @@ jobs:
           node collector/push-send.mjs
 
       - name: 変化があればコミット（Vercelが自動でサイトを更新）
+        if: always()
         run: |
           # Vercel(Hobby)はリポジトリ所有者のコミットだけをデプロイするので、所有者名義でコミットする
           git config user.name "inouekatsuo-tech"
