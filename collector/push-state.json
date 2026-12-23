@@ -1,8 +1,5 @@
 {
  "sent": [
-  "live:2026-10-10:TOKYO FM「No BUDDiiS」",
-  "news:x2108905396383650143",
-  "news:x2108900134021206380",
   "news:x2108899849500524629",
   "live:2026-10-11:SUPER ROCK CITY HIROSHIMA2026DX",
   "live:2026-10-11:1stシングル『はつ恋ONDO』発売記念リリースイベント",
@@ -499,7 +496,10 @@
   "live:2026-12-23:「BOYS AND READ 004」",
   "live:2026-12-23:TBS「SASUKE」",
   "live:2026-12-23:「Ray2月号 特別版」",
-  "live:2026-12-23:CSテレ朝チャンネル1「ONE N’ ONLY『Merry XmaSWAG 2026 〜メガホリ〜』」"
+  "live:2026-12-23:CSテレ朝チャンネル1「ONE N’ ONLY『Merry XmaSWAG 2026 〜メガホリ〜』」",
+  "remind:2026-12-23:s50001907-2026-12-23-lienel",
+  "remind:2026-12-23:s50001907-2026-12-23-buddiis",
+  "live:2026-12-23:Sakurashimejiの忘年会ライブ「きのこりあんの集い Vol.11」"
  ],
- "updated": "2026-12-22T21:54:13.376Z"
+ "updated": "2026-12-23T02:12:38.824Z"
 }
