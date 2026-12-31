@@ -1,7 +1,1943 @@
 {
- "updated": "2026-12-31T10:39:12.842Z",
+ "updated": "2026-12-31T18:38:50.822Z",
  "source": "https://ebidan.jp",
  "items": [
+  {
+   "id": "s50001977-2027-02-28-chotokkyu",
+   "kind": "schedule",
+   "g": "chotokkyu",
+   "cat": "media",
+   "label": "TV",
+   "t": "【TAKUYA】NHK総合大河ドラマ「逆賊の幕臣」",
+   "date": "2027-02-28",
+   "url": "https://ebidan.jp/schedule/detail/50001977",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001965-2027-02-28-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "media",
+   "label": "TV",
+   "t": "【佐野勇斗】日本テレビ系 日曜ドラマ「ディアマミー 俺たちの母ちゃんは、殺された。」",
+   "date": "2027-02-28",
+   "url": "https://ebidan.jp/schedule/detail/50001965",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001861-2027-02-28-icex",
+   "kind": "schedule",
+   "g": "icex",
+   "cat": "media",
+   "label": "TV",
+   "t": "【⼭本⿓⼈】ABCテレビ（関西ローカル）ドラマ L「ノイジールームメイト」",
+   "date": "2027-02-28",
+   "url": "https://ebidan.jp/schedule/detail/50001861",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001860-2027-02-28-icex",
+   "kind": "schedule",
+   "g": "icex",
+   "cat": "media",
+   "label": "TV",
+   "t": "【⼭本⿓⼈】ABCテレビ（関西ローカル）ドラマ L「ノイジールームメイト」",
+   "date": "2027-02-28",
+   "url": "https://ebidan.jp/schedule/detail/50001860",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001807-2027-02-28-lienel",
+   "kind": "schedule",
+   "g": "lienel",
+   "cat": "event",
+   "label": "LiVE&EVENT",
+   "t": "【埼玉】メジャー3rdシングル「ラブ！ディスコティック」発売記念イベント",
+   "date": "2027-02-28",
+   "url": "https://ebidan.jp/schedule/detail/50001807",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001588-2027-02-28-icex",
+   "kind": "schedule",
+   "g": "icex",
+   "cat": "event",
+   "label": "STAGE",
+   "t": "【阿久根温世／山本龍人】「聖剣伝説3 TRIALS of MANA THE STAGE 再演」",
+   "date": "2027-02-28",
+   "url": "https://ebidan.jp/schedule/detail/50001588",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001580-2027-02-28-chotokkyu",
+   "kind": "schedule",
+   "g": "chotokkyu",
+   "cat": "event",
+   "label": "STAGE",
+   "t": "【カイ】「聖剣伝説3 TRIALS of MANA THE STAGE 再演」",
+   "date": "2027-02-28",
+   "url": "https://ebidan.jp/schedule/detail/50001580",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001262-2027-02-28-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "event",
+   "label": "STAGE",
+   "t": "【吉田仁人】リーディングドラマ「ナビレラ」",
+   "date": "2027-02-28",
+   "url": "https://ebidan.jp/schedule/detail/50001262",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001159-2027-02-28-buddiis",
+   "kind": "schedule",
+   "g": "buddiis",
+   "cat": "event",
+   "label": "STAGE",
+   "t": "【SHOW】【埼玉】舞台「シャーロック・ホームズの冒険」",
+   "date": "2027-02-28",
+   "url": "https://ebidan.jp/schedule/detail/50001159",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001845-2027-02-27-icex",
+   "kind": "schedule",
+   "g": "icex",
+   "cat": "media",
+   "label": "TV",
+   "t": "【八神遼介】ABCテレビ「睨めば恋」",
+   "date": "2027-02-27",
+   "url": "https://ebidan.jp/schedule/detail/50001845",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001697-2027-02-27-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "media",
+   "label": "TV",
+   "t": "【吉田仁人／阿久根温世】東海テレビ・フジテレビ系全国ネット 土ドラ「いま「余生」って言いました？」",
+   "date": "2027-02-27",
+   "url": "https://ebidan.jp/schedule/detail/50001697",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001697-2027-02-27-icex",
+   "kind": "schedule",
+   "g": "icex",
+   "cat": "media",
+   "label": "TV",
+   "t": "【吉田仁人／阿久根温世】東海テレビ・フジテレビ系全国ネット 土ドラ「いま「余生」って言いました？」",
+   "date": "2027-02-27",
+   "url": "https://ebidan.jp/schedule/detail/50001697",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001587-2027-02-27-icex",
+   "kind": "schedule",
+   "g": "icex",
+   "cat": "event",
+   "label": "STAGE",
+   "t": "【阿久根温世／山本龍人】「聖剣伝説3 TRIALS of MANA THE STAGE 再演」",
+   "date": "2027-02-27",
+   "url": "https://ebidan.jp/schedule/detail/50001587",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001579-2027-02-27-chotokkyu",
+   "kind": "schedule",
+   "g": "chotokkyu",
+   "cat": "event",
+   "label": "STAGE",
+   "t": "【カイ】「聖剣伝説3 TRIALS of MANA THE STAGE 再演」",
+   "date": "2027-02-27",
+   "url": "https://ebidan.jp/schedule/detail/50001579",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001261-2027-02-27-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "event",
+   "label": "STAGE",
+   "t": "【吉田仁人】リーディングドラマ「ナビレラ」",
+   "date": "2027-02-27",
+   "url": "https://ebidan.jp/schedule/detail/50001261",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001213-2027-02-27-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "media",
+   "label": "TV",
+   "t": "TBS「M!LKの爆裂ミッション」",
+   "date": "2027-02-27",
+   "url": "https://ebidan.jp/schedule/detail/50001213",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001158-2027-02-27-buddiis",
+   "kind": "schedule",
+   "g": "buddiis",
+   "cat": "event",
+   "label": "STAGE",
+   "t": "【SHOW】【埼玉】舞台「シャーロック・ホームズの冒険」",
+   "date": "2027-02-27",
+   "url": "https://ebidan.jp/schedule/detail/50001158",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s10000932-2027-02-27-superdragon",
+   "kind": "schedule",
+   "g": "superdragon",
+   "cat": "other",
+   "label": "BiRTHDAY",
+   "t": "【HAPPY BiRTHDAY!】田中洸希",
+   "date": "2027-02-27",
+   "url": "https://ebidan.jp/schedule/detail/10000932",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s10000895-2027-02-27-superdragon",
+   "kind": "schedule",
+   "g": "superdragon",
+   "cat": "other",
+   "label": "BiRTHDAY",
+   "t": "【HAPPY BiRTHDAY!】古川毅",
+   "date": "2027-02-27",
+   "url": "https://ebidan.jp/schedule/detail/10000895",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001897-2027-02-26-genjibu",
+   "kind": "schedule",
+   "g": "genjibu",
+   "cat": "media",
+   "label": "TV",
+   "t": "【武藤潤】テレビ東京「ゆげたつらん」",
+   "date": "2027-02-26",
+   "url": "https://ebidan.jp/schedule/detail/50001897",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001602-2027-02-26-genjibu",
+   "kind": "schedule",
+   "g": "genjibu",
+   "cat": "media",
+   "label": "MOViE",
+   "t": "【長野凌大】「時空警察ヴェッカー シブヤネクサス」",
+   "date": "2027-02-26",
+   "url": "https://ebidan.jp/schedule/detail/50001602",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001578-2027-02-26-icex",
+   "kind": "schedule",
+   "g": "icex",
+   "cat": "event",
+   "label": "STAGE",
+   "t": "【阿久根温世／山本龍人】「聖剣伝説3 TRIALS of MANA THE STAGE 再演」",
+   "date": "2027-02-26",
+   "url": "https://ebidan.jp/schedule/detail/50001578",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001577-2027-02-26-chotokkyu",
+   "kind": "schedule",
+   "g": "chotokkyu",
+   "cat": "event",
+   "label": "STAGE",
+   "t": "【カイ】「聖剣伝説3 TRIALS of MANA THE STAGE 再演」",
+   "date": "2027-02-26",
+   "url": "https://ebidan.jp/schedule/detail/50001577",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001260-2027-02-26-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "event",
+   "label": "STAGE",
+   "t": "【吉田仁人】リーディングドラマ「ナビレラ」",
+   "date": "2027-02-26",
+   "url": "https://ebidan.jp/schedule/detail/50001260",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001745-2027-02-25-genjibu",
+   "kind": "schedule",
+   "g": "genjibu",
+   "cat": "media",
+   "label": "TV",
+   "t": "【杢代和人】フジテレビ系 新木曜劇場「この世は戦う価値がある」",
+   "date": "2027-02-25",
+   "url": "https://ebidan.jp/schedule/detail/50001745",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001676-2027-02-25-onenonly",
+   "kind": "schedule",
+   "g": "onenonly",
+   "cat": "media",
+   "label": "TV",
+   "t": "【REI】MBS ドラマフィル「そんなに言うなら抱いてやる」",
+   "date": "2027-02-25",
+   "url": "https://ebidan.jp/schedule/detail/50001676",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001241-2027-02-25-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "media",
+   "label": "TV",
+   "t": "【曽野舜太】NHK Eテレ「NHK高校講座 ベーシック英語」",
+   "date": "2027-02-25",
+   "url": "https://ebidan.jp/schedule/detail/50001241",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50000977-2027-02-25-genjibu",
+   "kind": "schedule",
+   "g": "genjibu",
+   "cat": "media",
+   "label": "TV",
+   "t": "テレビ朝日「ゲンジブハウス」",
+   "date": "2027-02-25",
+   "url": "https://ebidan.jp/schedule/detail/50000977",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50000950-2027-02-25-icex",
+   "kind": "schedule",
+   "g": "icex",
+   "cat": "media",
+   "label": "RADiO",
+   "t": "文化放送「ICEx の愛すべきラジオ」",
+   "date": "2027-02-25",
+   "url": "https://ebidan.jp/schedule/detail/50000950",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50000497-2027-02-25-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "media",
+   "label": "RADiO",
+   "t": "【吉田仁人】文化放送「M!LK 吉田仁人のレコメン！」",
+   "date": "2027-02-25",
+   "url": "https://ebidan.jp/schedule/detail/50000497",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001950-2027-02-24-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "media",
+   "label": "TV",
+   "t": "【山中柔太朗】カンテレ・フジテレビ系全国ネット 水ドラ★イレブン「週刊連載Fの大罪」",
+   "date": "2027-02-24",
+   "url": "https://ebidan.jp/schedule/detail/50001950",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001949-2027-02-24-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "media",
+   "label": "TV",
+   "t": "【山中柔太朗】カンテレ・フジテレビ系全国ネット 水ドラ★イレブン「週刊連載Fの大罪」",
+   "date": "2027-02-24",
+   "url": "https://ebidan.jp/schedule/detail/50001949",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001884-2027-02-24-onenonly",
+   "kind": "schedule",
+   "g": "onenonly",
+   "cat": "media",
+   "label": "TV",
+   "t": "【NAOYA】テレビ東京 ドラマNEXT「逆襲シンデレラ〜毒妹のすべてを奪うまで〜」",
+   "date": "2027-02-24",
+   "url": "https://ebidan.jp/schedule/detail/50001884",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001837-2027-02-24-genjibu",
+   "kind": "schedule",
+   "g": "genjibu",
+   "cat": "media",
+   "label": "TV",
+   "t": "【長野凌大】テレビ東京 ⽔ドラ25「俺たちつき合ってないから」",
+   "date": "2027-02-24",
+   "url": "https://ebidan.jp/schedule/detail/50001837",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001825-2027-02-24-buddiis",
+   "kind": "schedule",
+   "g": "buddiis",
+   "cat": "media",
+   "label": "TV",
+   "t": "【SHOW】テレビ大阪「サレ妻双子、復讐します。」",
+   "date": "2027-02-24",
+   "url": "https://ebidan.jp/schedule/detail/50001825",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001824-2027-02-24-buddiis",
+   "kind": "schedule",
+   "g": "buddiis",
+   "cat": "media",
+   "label": "TV",
+   "t": "【SHOW】テレビ大阪「サレ妻双子、復讐します。」",
+   "date": "2027-02-24",
+   "url": "https://ebidan.jp/schedule/detail/50001824",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001806-2027-02-24-lienel",
+   "kind": "schedule",
+   "g": "lienel",
+   "cat": "event",
+   "label": "LiVE&EVENT",
+   "t": "【関東】メジャー3rdシングル「ラブ！ディスコティック」発売記念イベント",
+   "date": "2027-02-24",
+   "url": "https://ebidan.jp/schedule/detail/50001806",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001664-2027-02-24-onenonly",
+   "kind": "schedule",
+   "g": "onenonly",
+   "cat": "media",
+   "label": "TV",
+   "t": "【HAYATO／長野凌大】中京テレビ・日本テレビ系 全国ネット 水曜プラチナイトドラマ「昭和だったら私だって結婚できるわ！」",
+   "date": "2027-02-24",
+   "url": "https://ebidan.jp/schedule/detail/50001664",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001664-2027-02-24-genjibu",
+   "kind": "schedule",
+   "g": "genjibu",
+   "cat": "media",
+   "label": "TV",
+   "t": "【HAYATO／長野凌大】中京テレビ・日本テレビ系 全国ネット 水曜プラチナイトドラマ「昭和だったら私だって結婚できるわ！」",
+   "date": "2027-02-24",
+   "url": "https://ebidan.jp/schedule/detail/50001664",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001120-2027-02-24-sakurashimeji",
+   "kind": "schedule",
+   "g": "sakurashimeji",
+   "cat": "media",
+   "label": "RADiO",
+   "t": "【田中雅功】MBSラジオ「ヤングタウンA水曜日」",
+   "date": "2027-02-24",
+   "url": "https://ebidan.jp/schedule/detail/50001120",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001637-2027-02-23-superdragon",
+   "kind": "schedule",
+   "g": "superdragon",
+   "cat": "media",
+   "label": "TV",
+   "t": "【田中洸希／大倉空人】フジテレビ(関東ローカル)「女優失格」",
+   "date": "2027-02-23",
+   "url": "https://ebidan.jp/schedule/detail/50001637",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001637-2027-02-23-genjibu",
+   "kind": "schedule",
+   "g": "genjibu",
+   "cat": "media",
+   "label": "TV",
+   "t": "【田中洸希／大倉空人】フジテレビ(関東ローカル)「女優失格」",
+   "date": "2027-02-23",
+   "url": "https://ebidan.jp/schedule/detail/50001637",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50000739-2027-02-23-onenonly",
+   "kind": "schedule",
+   "g": "onenonly",
+   "cat": "event",
+   "label": "LiVE&EVENT",
+   "t": "「RECOFES.2027 in 東京国際フォーラム ホールA」",
+   "date": "2027-02-23",
+   "url": "https://ebidan.jp/schedule/detail/50000739",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50000738-2027-02-23-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "event",
+   "label": "LiVE&EVENT",
+   "t": "【吉田仁人】「RECOFES.2027 in 東京国際フォーラム ホールA」",
+   "date": "2027-02-23",
+   "url": "https://ebidan.jp/schedule/detail/50000738",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50000335-2027-02-23-onenonly",
+   "kind": "schedule",
+   "g": "onenonly",
+   "cat": "media",
+   "label": "RADiO",
+   "t": "FM大阪「ONE N' ONLYの夜ふかしナイトフィーバー！」",
+   "date": "2027-02-23",
+   "url": "https://ebidan.jp/schedule/detail/50000335",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50002050-2027-02-22-chotokkyu",
+   "kind": "schedule",
+   "g": "chotokkyu",
+   "cat": "media",
+   "label": "TV",
+   "t": "【タカシ】TBS系「ラヴィット！」",
+   "date": "2027-02-22",
+   "url": "https://ebidan.jp/schedule/detail/50002050",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001921-2027-02-22-buddiis",
+   "kind": "schedule",
+   "g": "buddiis",
+   "cat": "event",
+   "label": "LiVE&EVENT",
+   "t": "【もーりーしゅーと】【東京】「もーりー兄弟のファンミーティングのつづきのつづき」",
+   "date": "2027-02-22",
+   "url": "https://ebidan.jp/schedule/detail/50001921",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001769-2027-02-22-onenonly",
+   "kind": "schedule",
+   "g": "onenonly",
+   "cat": "media",
+   "label": "TV",
+   "t": "【REI】日本テレビ系 ドラマDEEP「やっとお前が地獄に行くとこ見れるね」",
+   "date": "2027-02-22",
+   "url": "https://ebidan.jp/schedule/detail/50001769",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001480-2027-02-22-buddiis",
+   "kind": "schedule",
+   "g": "buddiis",
+   "cat": "event",
+   "label": "LiVE&EVENT",
+   "t": "【東京】「もーりー兄弟のファンミーティングのつづきのつづき」",
+   "date": "2027-02-22",
+   "url": "https://ebidan.jp/schedule/detail/50001480",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50000409-2027-02-22-chotokkyu",
+   "kind": "schedule",
+   "g": "chotokkyu",
+   "cat": "media",
+   "label": "RADiO",
+   "t": "【カイ／リョウガ】文化放送「稜海しました！超特急QR」",
+   "date": "2027-02-22",
+   "url": "https://ebidan.jp/schedule/detail/50000409",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001976-2027-02-21-chotokkyu",
+   "kind": "schedule",
+   "g": "chotokkyu",
+   "cat": "media",
+   "label": "TV",
+   "t": "【TAKUYA】NHK総合大河ドラマ「逆賊の幕臣」",
+   "date": "2027-02-21",
+   "url": "https://ebidan.jp/schedule/detail/50001976",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001964-2027-02-21-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "media",
+   "label": "TV",
+   "t": "【佐野勇斗】日本テレビ系 日曜ドラマ「ディアマミー 俺たちの母ちゃんは、殺された。」",
+   "date": "2027-02-21",
+   "url": "https://ebidan.jp/schedule/detail/50001964",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001859-2027-02-21-icex",
+   "kind": "schedule",
+   "g": "icex",
+   "cat": "media",
+   "label": "TV",
+   "t": "【⼭本⿓⼈】ABCテレビ（関西ローカル）ドラマ L「ノイジールームメイト」",
+   "date": "2027-02-21",
+   "url": "https://ebidan.jp/schedule/detail/50001859",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001858-2027-02-21-icex",
+   "kind": "schedule",
+   "g": "icex",
+   "cat": "media",
+   "label": "TV",
+   "t": "【⼭本⿓⼈】ABCテレビ（関西ローカル）ドラマ L「ノイジールームメイト」",
+   "date": "2027-02-21",
+   "url": "https://ebidan.jp/schedule/detail/50001858",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001844-2027-02-20-icex",
+   "kind": "schedule",
+   "g": "icex",
+   "cat": "media",
+   "label": "TV",
+   "t": "【八神遼介】ABCテレビ「睨めば恋」",
+   "date": "2027-02-20",
+   "url": "https://ebidan.jp/schedule/detail/50001844",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001696-2027-02-20-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "media",
+   "label": "TV",
+   "t": "【吉田仁人／阿久根温世】東海テレビ・フジテレビ系全国ネット 土ドラ「いま「余生」って言いました？」",
+   "date": "2027-02-20",
+   "url": "https://ebidan.jp/schedule/detail/50001696",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001696-2027-02-20-icex",
+   "kind": "schedule",
+   "g": "icex",
+   "cat": "media",
+   "label": "TV",
+   "t": "【吉田仁人／阿久根温世】東海テレビ・フジテレビ系全国ネット 土ドラ「いま「余生」って言いました？」",
+   "date": "2027-02-20",
+   "url": "https://ebidan.jp/schedule/detail/50001696",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001212-2027-02-20-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "media",
+   "label": "TV",
+   "t": "TBS「M!LKの爆裂ミッション」",
+   "date": "2027-02-20",
+   "url": "https://ebidan.jp/schedule/detail/50001212",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001896-2027-02-19-genjibu",
+   "kind": "schedule",
+   "g": "genjibu",
+   "cat": "media",
+   "label": "TV",
+   "t": "【武藤潤】テレビ東京「ゆげたつらん」",
+   "date": "2027-02-19",
+   "url": "https://ebidan.jp/schedule/detail/50001896",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001548-2027-02-19-lienel",
+   "kind": "schedule",
+   "g": "lienel",
+   "cat": "event",
+   "label": "STAGE",
+   "t": "【高岡ミロ／森田璃空】【愛知】舞台「花ざかりの君たちへ」",
+   "date": "2027-02-19",
+   "url": "https://ebidan.jp/schedule/detail/50001548",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001920-2027-02-18-buddiis",
+   "kind": "schedule",
+   "g": "buddiis",
+   "cat": "event",
+   "label": "LiVE&EVENT",
+   "t": "【もーりーしゅーと】【大阪】「もーりー兄弟のファンミーティングのつづきのつづき」",
+   "date": "2027-02-18",
+   "url": "https://ebidan.jp/schedule/detail/50001920",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001744-2027-02-18-genjibu",
+   "kind": "schedule",
+   "g": "genjibu",
+   "cat": "media",
+   "label": "TV",
+   "t": "【杢代和人】フジテレビ系 新木曜劇場「この世は戦う価値がある」",
+   "date": "2027-02-18",
+   "url": "https://ebidan.jp/schedule/detail/50001744",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001675-2027-02-18-onenonly",
+   "kind": "schedule",
+   "g": "onenonly",
+   "cat": "media",
+   "label": "TV",
+   "t": "【REI】MBS ドラマフィル「そんなに言うなら抱いてやる」",
+   "date": "2027-02-18",
+   "url": "https://ebidan.jp/schedule/detail/50001675",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001547-2027-02-18-lienel",
+   "kind": "schedule",
+   "g": "lienel",
+   "cat": "event",
+   "label": "STAGE",
+   "t": "【高岡ミロ／森田璃空】【愛知】舞台「花ざかりの君たちへ」",
+   "date": "2027-02-18",
+   "url": "https://ebidan.jp/schedule/detail/50001547",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001479-2027-02-18-buddiis",
+   "kind": "schedule",
+   "g": "buddiis",
+   "cat": "event",
+   "label": "LiVE&EVENT",
+   "t": "【大阪】「もーりー兄弟のファンミーティングのつづきのつづき」",
+   "date": "2027-02-18",
+   "url": "https://ebidan.jp/schedule/detail/50001479",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001240-2027-02-18-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "media",
+   "label": "TV",
+   "t": "【曽野舜太】NHK Eテレ「NHK高校講座 ベーシック英語」",
+   "date": "2027-02-18",
+   "url": "https://ebidan.jp/schedule/detail/50001240",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50000976-2027-02-18-genjibu",
+   "kind": "schedule",
+   "g": "genjibu",
+   "cat": "media",
+   "label": "TV",
+   "t": "テレビ朝日「ゲンジブハウス」",
+   "date": "2027-02-18",
+   "url": "https://ebidan.jp/schedule/detail/50000976",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50000949-2027-02-18-icex",
+   "kind": "schedule",
+   "g": "icex",
+   "cat": "media",
+   "label": "RADiO",
+   "t": "文化放送「ICEx の愛すべきラジオ」",
+   "date": "2027-02-18",
+   "url": "https://ebidan.jp/schedule/detail/50000949",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50000496-2027-02-18-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "media",
+   "label": "RADiO",
+   "t": "【吉田仁人】文化放送「M!LK 吉田仁人のレコメン！」",
+   "date": "2027-02-18",
+   "url": "https://ebidan.jp/schedule/detail/50000496",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001948-2027-02-17-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "media",
+   "label": "TV",
+   "t": "【山中柔太朗】カンテレ・フジテレビ系全国ネット 水ドラ★イレブン「週刊連載Fの大罪」",
+   "date": "2027-02-17",
+   "url": "https://ebidan.jp/schedule/detail/50001948",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001947-2027-02-17-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "media",
+   "label": "TV",
+   "t": "【山中柔太朗】カンテレ・フジテレビ系全国ネット 水ドラ★イレブン「週刊連載Fの大罪」",
+   "date": "2027-02-17",
+   "url": "https://ebidan.jp/schedule/detail/50001947",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001919-2027-02-17-buddiis",
+   "kind": "schedule",
+   "g": "buddiis",
+   "cat": "event",
+   "label": "LiVE&EVENT",
+   "t": "【もーりーしゅーと】【愛知】「もーりー兄弟のファンミーティングのつづきのつづき」",
+   "date": "2027-02-17",
+   "url": "https://ebidan.jp/schedule/detail/50001919",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001916-2027-02-17-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "media",
+   "label": "MAG",
+   "t": "【佐野勇斗】「佐野勇斗カレンダー2027.4-2028.3」",
+   "date": "2027-02-17",
+   "url": "https://ebidan.jp/schedule/detail/50001916",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001883-2027-02-17-onenonly",
+   "kind": "schedule",
+   "g": "onenonly",
+   "cat": "media",
+   "label": "TV",
+   "t": "【NAOYA】テレビ東京 ドラマNEXT「逆襲シンデレラ〜毒妹のすべてを奪うまで〜」",
+   "date": "2027-02-17",
+   "url": "https://ebidan.jp/schedule/detail/50001883",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001836-2027-02-17-genjibu",
+   "kind": "schedule",
+   "g": "genjibu",
+   "cat": "media",
+   "label": "TV",
+   "t": "【長野凌大】テレビ東京 ⽔ドラ25「俺たちつき合ってないから」",
+   "date": "2027-02-17",
+   "url": "https://ebidan.jp/schedule/detail/50001836",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001823-2027-02-17-buddiis",
+   "kind": "schedule",
+   "g": "buddiis",
+   "cat": "media",
+   "label": "TV",
+   "t": "【SHOW】テレビ大阪「サレ妻双子、復讐します。」",
+   "date": "2027-02-17",
+   "url": "https://ebidan.jp/schedule/detail/50001823",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001822-2027-02-17-buddiis",
+   "kind": "schedule",
+   "g": "buddiis",
+   "cat": "media",
+   "label": "TV",
+   "t": "【SHOW】テレビ大阪「サレ妻双子、復讐します。」",
+   "date": "2027-02-17",
+   "url": "https://ebidan.jp/schedule/detail/50001822",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001663-2027-02-17-onenonly",
+   "kind": "schedule",
+   "g": "onenonly",
+   "cat": "media",
+   "label": "TV",
+   "t": "【HAYATO／長野凌大】中京テレビ・日本テレビ系 全国ネット 水曜プラチナイトドラマ「昭和だったら私だって結婚できるわ！」",
+   "date": "2027-02-17",
+   "url": "https://ebidan.jp/schedule/detail/50001663",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001663-2027-02-17-genjibu",
+   "kind": "schedule",
+   "g": "genjibu",
+   "cat": "media",
+   "label": "TV",
+   "t": "【HAYATO／長野凌大】中京テレビ・日本テレビ系 全国ネット 水曜プラチナイトドラマ「昭和だったら私だって結婚できるわ！」",
+   "date": "2027-02-17",
+   "url": "https://ebidan.jp/schedule/detail/50001663",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001478-2027-02-17-buddiis",
+   "kind": "schedule",
+   "g": "buddiis",
+   "cat": "event",
+   "label": "LiVE&EVENT",
+   "t": "【愛知】「もーりー兄弟のファンミーティングのつづきのつづき」",
+   "date": "2027-02-17",
+   "url": "https://ebidan.jp/schedule/detail/50001478",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001119-2027-02-17-sakurashimeji",
+   "kind": "schedule",
+   "g": "sakurashimeji",
+   "cat": "media",
+   "label": "RADiO",
+   "t": "【田中雅功】MBSラジオ「ヤングタウンA水曜日」",
+   "date": "2027-02-17",
+   "url": "https://ebidan.jp/schedule/detail/50001119",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s10000923-2027-02-17-superdragon",
+   "kind": "schedule",
+   "g": "superdragon",
+   "cat": "other",
+   "label": "BiRTHDAY",
+   "t": "【HAPPY BiRTHDAY!】伊藤壮吾",
+   "date": "2027-02-17",
+   "url": "https://ebidan.jp/schedule/detail/10000923",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001917-2027-02-16-lienel",
+   "kind": "schedule",
+   "g": "lienel",
+   "cat": "event",
+   "label": "LiVE&EVENT",
+   "t": "「ダンエビ祭 ちょっと遅めの新年会2027」",
+   "date": "2027-02-16",
+   "url": "https://ebidan.jp/schedule/detail/50001917",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001917-2027-02-16-iiondo",
+   "kind": "schedule",
+   "g": "iiondo",
+   "cat": "event",
+   "label": "LiVE&EVENT",
+   "t": "「ダンエビ祭 ちょっと遅めの新年会2027」",
+   "date": "2027-02-16",
+   "url": "https://ebidan.jp/schedule/detail/50001917",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001917-2027-02-16-icex",
+   "kind": "schedule",
+   "g": "icex",
+   "cat": "event",
+   "label": "LiVE&EVENT",
+   "t": "「ダンエビ祭 ちょっと遅めの新年会2027」",
+   "date": "2027-02-16",
+   "url": "https://ebidan.jp/schedule/detail/50001917",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001636-2027-02-16-superdragon",
+   "kind": "schedule",
+   "g": "superdragon",
+   "cat": "media",
+   "label": "TV",
+   "t": "【田中洸希／大倉空人】フジテレビ(関東ローカル)「女優失格」",
+   "date": "2027-02-16",
+   "url": "https://ebidan.jp/schedule/detail/50001636",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001636-2027-02-16-genjibu",
+   "kind": "schedule",
+   "g": "genjibu",
+   "cat": "media",
+   "label": "TV",
+   "t": "【田中洸希／大倉空人】フジテレビ(関東ローカル)「女優失格」",
+   "date": "2027-02-16",
+   "url": "https://ebidan.jp/schedule/detail/50001636",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001473-2027-02-16-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "event",
+   "label": "LiVE&EVENT",
+   "t": "【山中柔太朗】 「劇場版 じゅうたろう『The セミナー』」",
+   "date": "2027-02-16",
+   "url": "https://ebidan.jp/schedule/detail/50001473",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50000334-2027-02-16-onenonly",
+   "kind": "schedule",
+   "g": "onenonly",
+   "cat": "media",
+   "label": "RADiO",
+   "t": "FM大阪「ONE N' ONLYの夜ふかしナイトフィーバー！」",
+   "date": "2027-02-16",
+   "url": "https://ebidan.jp/schedule/detail/50000334",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50002049-2027-02-15-chotokkyu",
+   "kind": "schedule",
+   "g": "chotokkyu",
+   "cat": "media",
+   "label": "TV",
+   "t": "【タカシ】TBS系「ラヴィット！」",
+   "date": "2027-02-15",
+   "url": "https://ebidan.jp/schedule/detail/50002049",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001768-2027-02-15-onenonly",
+   "kind": "schedule",
+   "g": "onenonly",
+   "cat": "media",
+   "label": "TV",
+   "t": "【REI】日本テレビ系 ドラマDEEP「やっとお前が地獄に行くとこ見れるね」",
+   "date": "2027-02-15",
+   "url": "https://ebidan.jp/schedule/detail/50001768",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001546-2027-02-15-lienel",
+   "kind": "schedule",
+   "g": "lienel",
+   "cat": "event",
+   "label": "STAGE",
+   "t": "【高岡ミロ／森田璃空】【大阪】舞台「花ざかりの君たちへ」",
+   "date": "2027-02-15",
+   "url": "https://ebidan.jp/schedule/detail/50001546",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50000408-2027-02-15-chotokkyu",
+   "kind": "schedule",
+   "g": "chotokkyu",
+   "cat": "media",
+   "label": "RADiO",
+   "t": "【カイ／リョウガ】文化放送「稜海しました！超特急QR」",
+   "date": "2027-02-15",
+   "url": "https://ebidan.jp/schedule/detail/50000408",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001975-2027-02-14-chotokkyu",
+   "kind": "schedule",
+   "g": "chotokkyu",
+   "cat": "media",
+   "label": "TV",
+   "t": "【TAKUYA】NHK総合大河ドラマ「逆賊の幕臣」",
+   "date": "2027-02-14",
+   "url": "https://ebidan.jp/schedule/detail/50001975",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001963-2027-02-14-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "media",
+   "label": "TV",
+   "t": "【佐野勇斗】日本テレビ系 日曜ドラマ「ディアマミー 俺たちの母ちゃんは、殺された。」",
+   "date": "2027-02-14",
+   "url": "https://ebidan.jp/schedule/detail/50001963",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001857-2027-02-14-icex",
+   "kind": "schedule",
+   "g": "icex",
+   "cat": "media",
+   "label": "TV",
+   "t": "【⼭本⿓⼈】ABCテレビ（関西ローカル）ドラマ L「ノイジールームメイト」",
+   "date": "2027-02-14",
+   "url": "https://ebidan.jp/schedule/detail/50001857",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001856-2027-02-14-icex",
+   "kind": "schedule",
+   "g": "icex",
+   "cat": "media",
+   "label": "TV",
+   "t": "【⼭本⿓⼈】ABCテレビ（関西ローカル）ドラマ L「ノイジールームメイト」",
+   "date": "2027-02-14",
+   "url": "https://ebidan.jp/schedule/detail/50001856",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001805-2027-02-14-lienel",
+   "kind": "schedule",
+   "g": "lienel",
+   "cat": "event",
+   "label": "LiVE&EVENT",
+   "t": "【東京】メジャー3rdシングル「ラブ！ディスコティック」発売記念イベント",
+   "date": "2027-02-14",
+   "url": "https://ebidan.jp/schedule/detail/50001805",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001601-2027-02-14-onenonly",
+   "kind": "schedule",
+   "g": "onenonly",
+   "cat": "media",
+   "label": "MAG",
+   "t": "【HAYATO】「ONE N' ONLY HAYATO PHOTOBOOK Transition」",
+   "date": "2027-02-14",
+   "url": "https://ebidan.jp/schedule/detail/50001601",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001545-2027-02-14-lienel",
+   "kind": "schedule",
+   "g": "lienel",
+   "cat": "event",
+   "label": "STAGE",
+   "t": "【高岡ミロ／森田璃空】【大阪】舞台「花ざかりの君たちへ」",
+   "date": "2027-02-14",
+   "url": "https://ebidan.jp/schedule/detail/50001545",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001174-2027-02-14-chotokkyu",
+   "kind": "schedule",
+   "g": "chotokkyu",
+   "cat": "event",
+   "label": "STAGE",
+   "t": "【タクヤ】【大阪】舞台「『ウルフムーン』ー狼月に昇るー」",
+   "date": "2027-02-14",
+   "url": "https://ebidan.jp/schedule/detail/50001174",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001157-2027-02-14-buddiis",
+   "kind": "schedule",
+   "g": "buddiis",
+   "cat": "event",
+   "label": "STAGE",
+   "t": "【SHOW】【東京】舞台「シャーロック・ホームズの冒険」",
+   "date": "2027-02-14",
+   "url": "https://ebidan.jp/schedule/detail/50001157",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001046-2027-02-14-superdragon",
+   "kind": "schedule",
+   "g": "superdragon",
+   "cat": "event",
+   "label": "LiVE&EVENT",
+   "t": "【福岡】SUPER★DRAGON LIVE TOUR 2027「house」",
+   "date": "2027-02-14",
+   "url": "https://ebidan.jp/schedule/detail/50001046",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001843-2027-02-13-icex",
+   "kind": "schedule",
+   "g": "icex",
+   "cat": "media",
+   "label": "TV",
+   "t": "【八神遼介】ABCテレビ「睨めば恋」",
+   "date": "2027-02-13",
+   "url": "https://ebidan.jp/schedule/detail/50001843",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001804-2027-02-13-lienel",
+   "kind": "schedule",
+   "g": "lienel",
+   "cat": "event",
+   "label": "LiVE&EVENT",
+   "t": "【埼玉】メジャー3rdシングル「ラブ！ディスコティック」発売記念イベント",
+   "date": "2027-02-13",
+   "url": "https://ebidan.jp/schedule/detail/50001804",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001695-2027-02-13-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "media",
+   "label": "TV",
+   "t": "【吉田仁人／阿久根温世】東海テレビ・フジテレビ系全国ネット 土ドラ「いま「余生」って言いました？」",
+   "date": "2027-02-13",
+   "url": "https://ebidan.jp/schedule/detail/50001695",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001695-2027-02-13-icex",
+   "kind": "schedule",
+   "g": "icex",
+   "cat": "media",
+   "label": "TV",
+   "t": "【吉田仁人／阿久根温世】東海テレビ・フジテレビ系全国ネット 土ドラ「いま「余生」って言いました？」",
+   "date": "2027-02-13",
+   "url": "https://ebidan.jp/schedule/detail/50001695",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001544-2027-02-13-lienel",
+   "kind": "schedule",
+   "g": "lienel",
+   "cat": "event",
+   "label": "STAGE",
+   "t": "【高岡ミロ／森田璃空】【大阪】舞台「花ざかりの君たちへ」",
+   "date": "2027-02-13",
+   "url": "https://ebidan.jp/schedule/detail/50001544",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001211-2027-02-13-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "media",
+   "label": "TV",
+   "t": "TBS「M!LKの爆裂ミッション」",
+   "date": "2027-02-13",
+   "url": "https://ebidan.jp/schedule/detail/50001211",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001173-2027-02-13-chotokkyu",
+   "kind": "schedule",
+   "g": "chotokkyu",
+   "cat": "event",
+   "label": "STAGE",
+   "t": "【タクヤ】【大阪】舞台「『ウルフムーン』ー狼月に昇るー」",
+   "date": "2027-02-13",
+   "url": "https://ebidan.jp/schedule/detail/50001173",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001895-2027-02-12-genjibu",
+   "kind": "schedule",
+   "g": "genjibu",
+   "cat": "media",
+   "label": "TV",
+   "t": "【武藤潤】テレビ東京「ゆげたつらん」",
+   "date": "2027-02-12",
+   "url": "https://ebidan.jp/schedule/detail/50001895",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001172-2027-02-12-chotokkyu",
+   "kind": "schedule",
+   "g": "chotokkyu",
+   "cat": "event",
+   "label": "STAGE",
+   "t": "【タクヤ】【大阪】舞台「『ウルフムーン』ー狼月に昇るー」",
+   "date": "2027-02-12",
+   "url": "https://ebidan.jp/schedule/detail/50001172",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001156-2027-02-12-buddiis",
+   "kind": "schedule",
+   "g": "buddiis",
+   "cat": "event",
+   "label": "STAGE",
+   "t": "【SHOW】【東京】舞台「シャーロック・ホームズの冒険」",
+   "date": "2027-02-12",
+   "url": "https://ebidan.jp/schedule/detail/50001156",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001743-2027-02-11-genjibu",
+   "kind": "schedule",
+   "g": "genjibu",
+   "cat": "media",
+   "label": "TV",
+   "t": "【杢代和人】フジテレビ系 新木曜劇場「この世は戦う価値がある」",
+   "date": "2027-02-11",
+   "url": "https://ebidan.jp/schedule/detail/50001743",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001674-2027-02-11-onenonly",
+   "kind": "schedule",
+   "g": "onenonly",
+   "cat": "media",
+   "label": "TV",
+   "t": "【REI】MBS ドラマフィル「そんなに言うなら抱いてやる」",
+   "date": "2027-02-11",
+   "url": "https://ebidan.jp/schedule/detail/50001674",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001472-2027-02-11-genjibu",
+   "kind": "schedule",
+   "g": "genjibu",
+   "cat": "media",
+   "label": "MOViE",
+   "t": "【杢代和人】 映画「リバイアサン」",
+   "date": "2027-02-11",
+   "url": "https://ebidan.jp/schedule/detail/50001472",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001239-2027-02-11-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "media",
+   "label": "TV",
+   "t": "【曽野舜太】NHK Eテレ「NHK高校講座 ベーシック英語」",
+   "date": "2027-02-11",
+   "url": "https://ebidan.jp/schedule/detail/50001239",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001171-2027-02-11-chotokkyu",
+   "kind": "schedule",
+   "g": "chotokkyu",
+   "cat": "event",
+   "label": "STAGE",
+   "t": "【タクヤ】【大阪】舞台「『ウルフムーン』ー狼月に昇るー」",
+   "date": "2027-02-11",
+   "url": "https://ebidan.jp/schedule/detail/50001171",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50000975-2027-02-11-genjibu",
+   "kind": "schedule",
+   "g": "genjibu",
+   "cat": "media",
+   "label": "TV",
+   "t": "テレビ朝日「ゲンジブハウス」",
+   "date": "2027-02-11",
+   "url": "https://ebidan.jp/schedule/detail/50000975",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50000948-2027-02-11-icex",
+   "kind": "schedule",
+   "g": "icex",
+   "cat": "media",
+   "label": "RADiO",
+   "t": "文化放送「ICEx の愛すべきラジオ」",
+   "date": "2027-02-11",
+   "url": "https://ebidan.jp/schedule/detail/50000948",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50000495-2027-02-11-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "media",
+   "label": "RADiO",
+   "t": "【吉田仁人】文化放送「M!LK 吉田仁人のレコメン！」",
+   "date": "2027-02-11",
+   "url": "https://ebidan.jp/schedule/detail/50000495",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001946-2027-02-10-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "media",
+   "label": "TV",
+   "t": "【山中柔太朗】カンテレ・フジテレビ系全国ネット 水ドラ★イレブン「週刊連載Fの大罪」",
+   "date": "2027-02-10",
+   "url": "https://ebidan.jp/schedule/detail/50001946",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001945-2027-02-10-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "media",
+   "label": "TV",
+   "t": "【山中柔太朗】カンテレ・フジテレビ系全国ネット 水ドラ★イレブン「週刊連載Fの大罪」",
+   "date": "2027-02-10",
+   "url": "https://ebidan.jp/schedule/detail/50001945",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001882-2027-02-10-onenonly",
+   "kind": "schedule",
+   "g": "onenonly",
+   "cat": "media",
+   "label": "TV",
+   "t": "【NAOYA】テレビ東京 ドラマNEXT「逆襲シンデレラ〜毒妹のすべてを奪うまで〜」",
+   "date": "2027-02-10",
+   "url": "https://ebidan.jp/schedule/detail/50001882",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001835-2027-02-10-genjibu",
+   "kind": "schedule",
+   "g": "genjibu",
+   "cat": "media",
+   "label": "TV",
+   "t": "【長野凌大】テレビ東京 ⽔ドラ25「俺たちつき合ってないから」",
+   "date": "2027-02-10",
+   "url": "https://ebidan.jp/schedule/detail/50001835",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001821-2027-02-10-buddiis",
+   "kind": "schedule",
+   "g": "buddiis",
+   "cat": "media",
+   "label": "TV",
+   "t": "【SHOW】テレビ大阪「サレ妻双子、復讐します。」",
+   "date": "2027-02-10",
+   "url": "https://ebidan.jp/schedule/detail/50001821",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001820-2027-02-10-buddiis",
+   "kind": "schedule",
+   "g": "buddiis",
+   "cat": "media",
+   "label": "TV",
+   "t": "【SHOW】テレビ大阪「サレ妻双子、復讐します。」",
+   "date": "2027-02-10",
+   "url": "https://ebidan.jp/schedule/detail/50001820",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001662-2027-02-10-onenonly",
+   "kind": "schedule",
+   "g": "onenonly",
+   "cat": "media",
+   "label": "TV",
+   "t": "【HAYATO／長野凌大】中京テレビ・日本テレビ系 全国ネット 水曜プラチナイトドラマ「昭和だったら私だって結婚できるわ！」",
+   "date": "2027-02-10",
+   "url": "https://ebidan.jp/schedule/detail/50001662",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001662-2027-02-10-genjibu",
+   "kind": "schedule",
+   "g": "genjibu",
+   "cat": "media",
+   "label": "TV",
+   "t": "【HAYATO／長野凌大】中京テレビ・日本テレビ系 全国ネット 水曜プラチナイトドラマ「昭和だったら私だって結婚できるわ！」",
+   "date": "2027-02-10",
+   "url": "https://ebidan.jp/schedule/detail/50001662",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001155-2027-02-10-buddiis",
+   "kind": "schedule",
+   "g": "buddiis",
+   "cat": "event",
+   "label": "STAGE",
+   "t": "【SHOW】【東京】舞台「シャーロック・ホームズの冒険」",
+   "date": "2027-02-10",
+   "url": "https://ebidan.jp/schedule/detail/50001155",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001118-2027-02-10-sakurashimeji",
+   "kind": "schedule",
+   "g": "sakurashimeji",
+   "cat": "media",
+   "label": "RADiO",
+   "t": "【田中雅功】MBSラジオ「ヤングタウンA水曜日」",
+   "date": "2027-02-10",
+   "url": "https://ebidan.jp/schedule/detail/50001118",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001635-2027-02-09-superdragon",
+   "kind": "schedule",
+   "g": "superdragon",
+   "cat": "media",
+   "label": "TV",
+   "t": "【田中洸希／大倉空人】フジテレビ(関東ローカル)「女優失格」",
+   "date": "2027-02-09",
+   "url": "https://ebidan.jp/schedule/detail/50001635",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001635-2027-02-09-genjibu",
+   "kind": "schedule",
+   "g": "genjibu",
+   "cat": "media",
+   "label": "TV",
+   "t": "【田中洸希／大倉空人】フジテレビ(関東ローカル)「女優失格」",
+   "date": "2027-02-09",
+   "url": "https://ebidan.jp/schedule/detail/50001635",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50000333-2027-02-09-onenonly",
+   "kind": "schedule",
+   "g": "onenonly",
+   "cat": "media",
+   "label": "RADiO",
+   "t": "FM大阪「ONE N' ONLYの夜ふかしナイトフィーバー！」",
+   "date": "2027-02-09",
+   "url": "https://ebidan.jp/schedule/detail/50000333",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50002048-2027-02-08-chotokkyu",
+   "kind": "schedule",
+   "g": "chotokkyu",
+   "cat": "media",
+   "label": "TV",
+   "t": "【タカシ】TBS系「ラヴィット！」",
+   "date": "2027-02-08",
+   "url": "https://ebidan.jp/schedule/detail/50002048",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001767-2027-02-08-onenonly",
+   "kind": "schedule",
+   "g": "onenonly",
+   "cat": "media",
+   "label": "TV",
+   "t": "【REI】日本テレビ系 ドラマDEEP「やっとお前が地獄に行くとこ見れるね」",
+   "date": "2027-02-08",
+   "url": "https://ebidan.jp/schedule/detail/50001767",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50000407-2027-02-08-chotokkyu",
+   "kind": "schedule",
+   "g": "chotokkyu",
+   "cat": "media",
+   "label": "RADiO",
+   "t": "【カイ／リョウガ】文化放送「稜海しました！超特急QR」",
+   "date": "2027-02-08",
+   "url": "https://ebidan.jp/schedule/detail/50000407",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001974-2027-02-07-chotokkyu",
+   "kind": "schedule",
+   "g": "chotokkyu",
+   "cat": "media",
+   "label": "TV",
+   "t": "【TAKUYA】NHK総合大河ドラマ「逆賊の幕臣」",
+   "date": "2027-02-07",
+   "url": "https://ebidan.jp/schedule/detail/50001974",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001962-2027-02-07-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "media",
+   "label": "TV",
+   "t": "【佐野勇斗】日本テレビ系 日曜ドラマ「ディアマミー 俺たちの母ちゃんは、殺された。」",
+   "date": "2027-02-07",
+   "url": "https://ebidan.jp/schedule/detail/50001962",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001855-2027-02-07-icex",
+   "kind": "schedule",
+   "g": "icex",
+   "cat": "media",
+   "label": "TV",
+   "t": "【⼭本⿓⼈】ABCテレビ（関西ローカル）ドラマ L「ノイジールームメイト」",
+   "date": "2027-02-07",
+   "url": "https://ebidan.jp/schedule/detail/50001855",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001854-2027-02-07-icex",
+   "kind": "schedule",
+   "g": "icex",
+   "cat": "media",
+   "label": "TV",
+   "t": "【⼭本⿓⼈】ABCテレビ（関西ローカル）ドラマ L「ノイジールームメイト」",
+   "date": "2027-02-07",
+   "url": "https://ebidan.jp/schedule/detail/50001854",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001170-2027-02-07-chotokkyu",
+   "kind": "schedule",
+   "g": "chotokkyu",
+   "cat": "event",
+   "label": "STAGE",
+   "t": "【タクヤ】【東京】舞台「『ウルフムーン』ー狼月に昇るー」",
+   "date": "2027-02-07",
+   "url": "https://ebidan.jp/schedule/detail/50001170",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001842-2027-02-06-icex",
+   "kind": "schedule",
+   "g": "icex",
+   "cat": "media",
+   "label": "TV",
+   "t": "【八神遼介】ABCテレビ「睨めば恋」",
+   "date": "2027-02-06",
+   "url": "https://ebidan.jp/schedule/detail/50001842",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001694-2027-02-06-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "media",
+   "label": "TV",
+   "t": "【吉田仁人／阿久根温世】東海テレビ・フジテレビ系全国ネット 土ドラ「いま「余生」って言いました？」",
+   "date": "2027-02-06",
+   "url": "https://ebidan.jp/schedule/detail/50001694",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001694-2027-02-06-icex",
+   "kind": "schedule",
+   "g": "icex",
+   "cat": "media",
+   "label": "TV",
+   "t": "【吉田仁人／阿久根温世】東海テレビ・フジテレビ系全国ネット 土ドラ「いま「余生」って言いました？」",
+   "date": "2027-02-06",
+   "url": "https://ebidan.jp/schedule/detail/50001694",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001210-2027-02-06-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "media",
+   "label": "TV",
+   "t": "TBS「M!LKの爆裂ミッション」",
+   "date": "2027-02-06",
+   "url": "https://ebidan.jp/schedule/detail/50001210",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001169-2027-02-06-chotokkyu",
+   "kind": "schedule",
+   "g": "chotokkyu",
+   "cat": "event",
+   "label": "STAGE",
+   "t": "【タクヤ】【東京】舞台「『ウルフムーン』ー狼月に昇るー」",
+   "date": "2027-02-06",
+   "url": "https://ebidan.jp/schedule/detail/50001169",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001045-2027-02-06-superdragon",
+   "kind": "schedule",
+   "g": "superdragon",
+   "cat": "event",
+   "label": "LiVE&EVENT",
+   "t": "【愛知】SUPER★DRAGON LIVE TOUR 2027「house」",
+   "date": "2027-02-06",
+   "url": "https://ebidan.jp/schedule/detail/50001045",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001894-2027-02-05-genjibu",
+   "kind": "schedule",
+   "g": "genjibu",
+   "cat": "media",
+   "label": "TV",
+   "t": "【武藤潤】テレビ東京「ゆげたつらん」",
+   "date": "2027-02-05",
+   "url": "https://ebidan.jp/schedule/detail/50001894",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001168-2027-02-05-chotokkyu",
+   "kind": "schedule",
+   "g": "chotokkyu",
+   "cat": "event",
+   "label": "STAGE",
+   "t": "【タクヤ】【東京】舞台「『ウルフムーン』ー狼月に昇るー」",
+   "date": "2027-02-05",
+   "url": "https://ebidan.jp/schedule/detail/50001168",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001742-2027-02-04-genjibu",
+   "kind": "schedule",
+   "g": "genjibu",
+   "cat": "media",
+   "label": "TV",
+   "t": "【杢代和人】フジテレビ系 新木曜劇場「この世は戦う価値がある」",
+   "date": "2027-02-04",
+   "url": "https://ebidan.jp/schedule/detail/50001742",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001673-2027-02-04-onenonly",
+   "kind": "schedule",
+   "g": "onenonly",
+   "cat": "media",
+   "label": "TV",
+   "t": "【REI】MBS ドラマフィル「そんなに言うなら抱いてやる」",
+   "date": "2027-02-04",
+   "url": "https://ebidan.jp/schedule/detail/50001673",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001238-2027-02-04-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "media",
+   "label": "TV",
+   "t": "【曽野舜太】NHK Eテレ「NHK高校講座 ベーシック英語」",
+   "date": "2027-02-04",
+   "url": "https://ebidan.jp/schedule/detail/50001238",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001167-2027-02-04-chotokkyu",
+   "kind": "schedule",
+   "g": "chotokkyu",
+   "cat": "event",
+   "label": "STAGE",
+   "t": "【タクヤ】【東京】舞台「『ウルフムーン』ー狼月に昇るー」",
+   "date": "2027-02-04",
+   "url": "https://ebidan.jp/schedule/detail/50001167",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50000974-2027-02-04-genjibu",
+   "kind": "schedule",
+   "g": "genjibu",
+   "cat": "media",
+   "label": "TV",
+   "t": "テレビ朝日「ゲンジブハウス」",
+   "date": "2027-02-04",
+   "url": "https://ebidan.jp/schedule/detail/50000974",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50000947-2027-02-04-icex",
+   "kind": "schedule",
+   "g": "icex",
+   "cat": "media",
+   "label": "RADiO",
+   "t": "文化放送「ICEx の愛すべきラジオ」",
+   "date": "2027-02-04",
+   "url": "https://ebidan.jp/schedule/detail/50000947",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50000494-2027-02-04-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "media",
+   "label": "RADiO",
+   "t": "【吉田仁人】文化放送「M!LK 吉田仁人のレコメン！」",
+   "date": "2027-02-04",
+   "url": "https://ebidan.jp/schedule/detail/50000494",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001944-2027-02-03-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "media",
+   "label": "TV",
+   "t": "【山中柔太朗】カンテレ・フジテレビ系全国ネット 水ドラ★イレブン「週刊連載Fの大罪」",
+   "date": "2027-02-03",
+   "url": "https://ebidan.jp/schedule/detail/50001944",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001943-2027-02-03-milk",
+   "kind": "schedule",
+   "g": "milk",
+   "cat": "media",
+   "label": "TV",
+   "t": "【山中柔太朗】カンテレ・フジテレビ系全国ネット 水ドラ★イレブン「週刊連載Fの大罪」",
+   "date": "2027-02-03",
+   "url": "https://ebidan.jp/schedule/detail/50001943",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001918-2027-02-03-chotokkyu",
+   "kind": "schedule",
+   "g": "chotokkyu",
+   "cat": "event",
+   "label": "STAGE",
+   "t": "【リョウガ】アニマックス朗読劇「逆転裁判Re:2」",
+   "date": "2027-02-03",
+   "url": "https://ebidan.jp/schedule/detail/50001918",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001881-2027-02-03-onenonly",
+   "kind": "schedule",
+   "g": "onenonly",
+   "cat": "media",
+   "label": "TV",
+   "t": "【NAOYA】テレビ東京 ドラマNEXT「逆襲シンデレラ〜毒妹のすべてを奪うまで〜」",
+   "date": "2027-02-03",
+   "url": "https://ebidan.jp/schedule/detail/50001881",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001834-2027-02-03-genjibu",
+   "kind": "schedule",
+   "g": "genjibu",
+   "cat": "media",
+   "label": "TV",
+   "t": "【長野凌大】テレビ東京 ⽔ドラ25「俺たちつき合ってないから」",
+   "date": "2027-02-03",
+   "url": "https://ebidan.jp/schedule/detail/50001834",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001819-2027-02-03-buddiis",
+   "kind": "schedule",
+   "g": "buddiis",
+   "cat": "media",
+   "label": "TV",
+   "t": "【SHOW】テレビ大阪「サレ妻双子、復讐します。」",
+   "date": "2027-02-03",
+   "url": "https://ebidan.jp/schedule/detail/50001819",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001818-2027-02-03-buddiis",
+   "kind": "schedule",
+   "g": "buddiis",
+   "cat": "media",
+   "label": "TV",
+   "t": "【SHOW】テレビ大阪「サレ妻双子、復讐します。」",
+   "date": "2027-02-03",
+   "url": "https://ebidan.jp/schedule/detail/50001818",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001661-2027-02-03-onenonly",
+   "kind": "schedule",
+   "g": "onenonly",
+   "cat": "media",
+   "label": "TV",
+   "t": "【HAYATO／長野凌大】中京テレビ・日本テレビ系 全国ネット 水曜プラチナイトドラマ「昭和だったら私だって結婚できるわ！」",
+   "date": "2027-02-03",
+   "url": "https://ebidan.jp/schedule/detail/50001661",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001661-2027-02-03-genjibu",
+   "kind": "schedule",
+   "g": "genjibu",
+   "cat": "media",
+   "label": "TV",
+   "t": "【HAYATO／長野凌大】中京テレビ・日本テレビ系 全国ネット 水曜プラチナイトドラマ「昭和だったら私だって結婚できるわ！」",
+   "date": "2027-02-03",
+   "url": "https://ebidan.jp/schedule/detail/50001661",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001117-2027-02-03-sakurashimeji",
+   "kind": "schedule",
+   "g": "sakurashimeji",
+   "cat": "media",
+   "label": "RADiO",
+   "t": "【田中雅功】MBSラジオ「ヤングタウンA水曜日」",
+   "date": "2027-02-03",
+   "url": "https://ebidan.jp/schedule/detail/50001117",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001634-2027-02-02-superdragon",
+   "kind": "schedule",
+   "g": "superdragon",
+   "cat": "media",
+   "label": "TV",
+   "t": "【田中洸希／大倉空人】フジテレビ(関東ローカル)「女優失格」",
+   "date": "2027-02-02",
+   "url": "https://ebidan.jp/schedule/detail/50001634",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001634-2027-02-02-genjibu",
+   "kind": "schedule",
+   "g": "genjibu",
+   "cat": "media",
+   "label": "TV",
+   "t": "【田中洸希／大倉空人】フジテレビ(関東ローカル)「女優失格」",
+   "date": "2027-02-02",
+   "url": "https://ebidan.jp/schedule/detail/50001634",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001249-2027-02-02-buddiis",
+   "kind": "schedule",
+   "g": "buddiis",
+   "cat": "media",
+   "label": "MAG",
+   "t": "【FUMIYA】高尾楓弥 1st写真集 「花楓弥」(ふみや)",
+   "date": "2027-02-02",
+   "url": "https://ebidan.jp/schedule/detail/50001249",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001166-2027-02-02-chotokkyu",
+   "kind": "schedule",
+   "g": "chotokkyu",
+   "cat": "event",
+   "label": "STAGE",
+   "t": "【タクヤ】【東京】舞台「『ウルフムーン』ー狼月に昇るー」",
+   "date": "2027-02-02",
+   "url": "https://ebidan.jp/schedule/detail/50001166",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50000332-2027-02-02-onenonly",
+   "kind": "schedule",
+   "g": "onenonly",
+   "cat": "media",
+   "label": "RADiO",
+   "t": "FM大阪「ONE N' ONLYの夜ふかしナイトフィーバー！」",
+   "date": "2027-02-02",
+   "url": "https://ebidan.jp/schedule/detail/50000332",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50002047-2027-02-01-chotokkyu",
+   "kind": "schedule",
+   "g": "chotokkyu",
+   "cat": "media",
+   "label": "TV",
+   "t": "【タカシ】TBS系「ラヴィット！」",
+   "date": "2027-02-01",
+   "url": "https://ebidan.jp/schedule/detail/50002047",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001766-2027-02-01-onenonly",
+   "kind": "schedule",
+   "g": "onenonly",
+   "cat": "media",
+   "label": "TV",
+   "t": "【REI】日本テレビ系 ドラマDEEP「やっとお前が地獄に行くとこ見れるね」",
+   "date": "2027-02-01",
+   "url": "https://ebidan.jp/schedule/detail/50001766",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50001165-2027-02-01-chotokkyu",
+   "kind": "schedule",
+   "g": "chotokkyu",
+   "cat": "event",
+   "label": "STAGE",
+   "t": "【タクヤ】【東京】舞台「『ウルフムーン』ー狼月に昇るー」",
+   "date": "2027-02-01",
+   "url": "https://ebidan.jp/schedule/detail/50001165",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
+  {
+   "id": "s50000406-2027-02-01-chotokkyu",
+   "kind": "schedule",
+   "g": "chotokkyu",
+   "cat": "media",
+   "label": "RADiO",
+   "t": "【カイ／リョウガ】文化放送「稜海しました！超特急QR」",
+   "date": "2027-02-01",
+   "url": "https://ebidan.jp/schedule/detail/50000406",
+   "seen": "2026-12-31T18:38:41.237Z"
+  },
   {
    "id": "s50002027-2027-01-31-iiondo",
    "kind": "schedule",
@@ -11,7 +1947,7 @@
    "t": "【埼玉】「Yes! 飛び出せ! 僕らの移動教室」リリースイベント",
    "date": "2027-01-31",
    "url": "https://ebidan.jp/schedule/detail/50002027",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001973-2027-01-31-chotokkyu",
@@ -22,7 +1958,7 @@
    "t": "【TAKUYA】NHK総合大河ドラマ「逆賊の幕臣」",
    "date": "2027-01-31",
    "url": "https://ebidan.jp/schedule/detail/50001973",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001961-2027-01-31-milk",
@@ -33,7 +1969,7 @@
    "t": "【佐野勇斗】日本テレビ系 日曜ドラマ「ディアマミー 俺たちの母ちゃんは、殺された。」",
    "date": "2027-01-31",
    "url": "https://ebidan.jp/schedule/detail/50001961",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001914-2027-01-31-chotokkyu",
@@ -44,7 +1980,7 @@
    "t": "【ユーキ】ABEMA「Heads Up Dungeon」",
    "date": "2027-01-31",
    "url": "https://ebidan.jp/schedule/detail/50001914",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001853-2027-01-31-icex",
@@ -55,7 +1991,7 @@
    "t": "【⼭本⿓⼈】ABCテレビ（関西ローカル）ドラマ L「ノイジールームメイト」",
    "date": "2027-01-31",
    "url": "https://ebidan.jp/schedule/detail/50001853",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001852-2027-01-31-icex",
@@ -66,7 +2002,7 @@
    "t": "【⼭本⿓⼈】ABCテレビ（関西ローカル）ドラマ L「ノイジールームメイト」",
    "date": "2027-01-31",
    "url": "https://ebidan.jp/schedule/detail/50001852",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001164-2027-01-31-chotokkyu",
@@ -77,7 +2013,7 @@
    "t": "【タクヤ】【東京】舞台「『ウルフムーン』ー狼月に昇るー」",
    "date": "2027-01-31",
    "url": "https://ebidan.jp/schedule/detail/50001164",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001841-2027-01-30-icex",
@@ -88,7 +2024,7 @@
    "t": "【八神遼介】ABCテレビ「睨めば恋」",
    "date": "2027-01-30",
    "url": "https://ebidan.jp/schedule/detail/50001841",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001800-2027-01-30-iiondo",
@@ -99,7 +2035,7 @@
    "t": "【千葉】2nd シングル『ツンデレシピ』発売記念リリースイベント",
    "date": "2027-01-30",
    "url": "https://ebidan.jp/schedule/detail/50001800",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001693-2027-01-30-milk",
@@ -110,7 +2046,7 @@
    "t": "【吉田仁人／阿久根温世】東海テレビ・フジテレビ系全国ネット 土ドラ「いま「余生」って言いました？」",
    "date": "2027-01-30",
    "url": "https://ebidan.jp/schedule/detail/50001693",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001693-2027-01-30-icex",
@@ -121,7 +2057,7 @@
    "t": "【吉田仁人／阿久根温世】東海テレビ・フジテレビ系全国ネット 土ドラ「いま「余生」って言いました？」",
    "date": "2027-01-30",
    "url": "https://ebidan.jp/schedule/detail/50001693",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001458-2027-01-30-lienel",
@@ -132,7 +2068,7 @@
    "t": "【高岡ミロ／森田璃空】日本テレビ ドラマ「花ざかりの君たちへ」",
    "date": "2027-01-30",
    "url": "https://ebidan.jp/schedule/detail/50001458",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001209-2027-01-30-milk",
@@ -143,7 +2079,7 @@
    "t": "TBS「M!LKの爆裂ミッション」",
    "date": "2027-01-30",
    "url": "https://ebidan.jp/schedule/detail/50001209",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001163-2027-01-30-chotokkyu",
@@ -154,7 +2090,7 @@
    "t": "【タクヤ】【東京】舞台「『ウルフムーン』ー狼月に昇るー」",
    "date": "2027-01-30",
    "url": "https://ebidan.jp/schedule/detail/50001163",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001893-2027-01-29-genjibu",
@@ -165,7 +2101,7 @@
    "t": "【武藤潤】テレビ東京「ゆげたつらん」",
    "date": "2027-01-29",
    "url": "https://ebidan.jp/schedule/detail/50001893",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001162-2027-01-29-chotokkyu",
@@ -176,7 +2112,7 @@
    "t": "【タクヤ】【東京】舞台「『ウルフムーン』ー狼月に昇るー」",
    "date": "2027-01-29",
    "url": "https://ebidan.jp/schedule/detail/50001162",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s10000885-2027-01-29-superdragon",
@@ -187,7 +2123,7 @@
    "t": "【HAPPY BiRTHDAY!】志村玲於",
    "date": "2027-01-29",
    "url": "https://ebidan.jp/schedule/detail/10000885",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001741-2027-01-28-genjibu",
@@ -198,7 +2134,7 @@
    "t": "【杢代和人】フジテレビ系 新木曜劇場「この世は戦う価値がある」",
    "date": "2027-01-28",
    "url": "https://ebidan.jp/schedule/detail/50001741",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001672-2027-01-28-onenonly",
@@ -209,7 +2145,7 @@
    "t": "【REI】MBS ドラマフィル「そんなに言うなら抱いてやる」",
    "date": "2027-01-28",
    "url": "https://ebidan.jp/schedule/detail/50001672",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001237-2027-01-28-milk",
@@ -220,7 +2156,7 @@
    "t": "【曽野舜太】NHK Eテレ「NHK高校講座 ベーシック英語」",
    "date": "2027-01-28",
    "url": "https://ebidan.jp/schedule/detail/50001237",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50000973-2027-01-28-genjibu",
@@ -231,7 +2167,7 @@
    "t": "テレビ朝日「ゲンジブハウス」",
    "date": "2027-01-28",
    "url": "https://ebidan.jp/schedule/detail/50000973",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50000946-2027-01-28-icex",
@@ -242,7 +2178,7 @@
    "t": "文化放送「ICEx の愛すべきラジオ」",
    "date": "2027-01-28",
    "url": "https://ebidan.jp/schedule/detail/50000946",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50000493-2027-01-28-milk",
@@ -253,7 +2189,7 @@
    "t": "【吉田仁人】文化放送「M!LK 吉田仁人のレコメン！」",
    "date": "2027-01-28",
    "url": "https://ebidan.jp/schedule/detail/50000493",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001942-2027-01-27-milk",
@@ -264,7 +2200,7 @@
    "t": "【山中柔太朗】カンテレ・フジテレビ系全国ネット 水ドラ★イレブン「週刊連載Fの大罪」",
    "date": "2027-01-27",
    "url": "https://ebidan.jp/schedule/detail/50001942",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001941-2027-01-27-milk",
@@ -275,7 +2211,7 @@
    "t": "【山中柔太朗】カンテレ・フジテレビ系全国ネット 水ドラ★イレブン「週刊連載Fの大罪」",
    "date": "2027-01-27",
    "url": "https://ebidan.jp/schedule/detail/50001941",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001880-2027-01-27-onenonly",
@@ -286,7 +2222,7 @@
    "t": "【NAOYA】テレビ東京 ドラマNEXT「逆襲シンデレラ〜毒妹のすべてを奪うまで〜」",
    "date": "2027-01-27",
    "url": "https://ebidan.jp/schedule/detail/50001880",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001833-2027-01-27-genjibu",
@@ -297,7 +2233,7 @@
    "t": "【長野凌大】テレビ東京 ⽔ドラ25「俺たちつき合ってないから」",
    "date": "2027-01-27",
    "url": "https://ebidan.jp/schedule/detail/50001833",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001817-2027-01-27-buddiis",
@@ -308,7 +2244,7 @@
    "t": "【SHOW】テレビ大阪「サレ妻双子、復讐します。」",
    "date": "2027-01-27",
    "url": "https://ebidan.jp/schedule/detail/50001817",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001816-2027-01-27-buddiis",
@@ -319,7 +2255,7 @@
    "t": "【SHOW】テレビ大阪「サレ妻双子、復讐します。」",
    "date": "2027-01-27",
    "url": "https://ebidan.jp/schedule/detail/50001816",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001660-2027-01-27-onenonly",
@@ -330,7 +2266,7 @@
    "t": "【HAYATO／長野凌大】中京テレビ・日本テレビ系 全国ネット 水曜プラチナイトドラマ「昭和だったら私だって結婚できるわ！」",
    "date": "2027-01-27",
    "url": "https://ebidan.jp/schedule/detail/50001660",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001660-2027-01-27-genjibu",
@@ -341,7 +2277,7 @@
    "t": "【HAYATO／長野凌大】中京テレビ・日本テレビ系 全国ネット 水曜プラチナイトドラマ「昭和だったら私だって結婚できるわ！」",
    "date": "2027-01-27",
    "url": "https://ebidan.jp/schedule/detail/50001660",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001116-2027-01-27-sakurashimeji",
@@ -352,7 +2288,7 @@
    "t": "【田中雅功】MBSラジオ「ヤングタウンA水曜日」",
    "date": "2027-01-27",
    "url": "https://ebidan.jp/schedule/detail/50001116",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50002043-2027-01-26-chotokkyu",
@@ -363,7 +2299,7 @@
    "t": "【カイ】日本テレビ「龍宮城のカリスマの宿題」",
    "date": "2027-01-26",
    "url": "https://ebidan.jp/schedule/detail/50002043",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001915-2027-01-26-iiondo",
@@ -374,7 +2310,7 @@
    "t": "【三戸琳仁】『「そのまま」描いていい写真集 なつめさんち×マサヤ・イチ』",
    "date": "2027-01-26",
    "url": "https://ebidan.jp/schedule/detail/50001915",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001633-2027-01-26-superdragon",
@@ -385,7 +2321,7 @@
    "t": "【田中洸希／大倉空人】フジテレビ(関東ローカル)「女優失格」",
    "date": "2027-01-26",
    "url": "https://ebidan.jp/schedule/detail/50001633",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001633-2027-01-26-genjibu",
@@ -396,7 +2332,7 @@
    "t": "【田中洸希／大倉空人】フジテレビ(関東ローカル)「女優失格」",
    "date": "2027-01-26",
    "url": "https://ebidan.jp/schedule/detail/50001633",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50000331-2027-01-26-onenonly",
@@ -407,7 +2343,7 @@
    "t": "FM大阪「ONE N' ONLYの夜ふかしナイトフィーバー！」",
    "date": "2027-01-26",
    "url": "https://ebidan.jp/schedule/detail/50000331",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50002046-2027-01-25-chotokkyu",
@@ -418,7 +2354,7 @@
    "t": "【タカシ】TBS系「ラヴィット！」",
    "date": "2027-01-25",
    "url": "https://ebidan.jp/schedule/detail/50002046",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001765-2027-01-25-onenonly",
@@ -429,7 +2365,7 @@
    "t": "【REI】日本テレビ系 ドラマDEEP「やっとお前が地獄に行くとこ見れるね」",
    "date": "2027-01-25",
    "url": "https://ebidan.jp/schedule/detail/50001765",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50000405-2027-01-25-chotokkyu",
@@ -440,7 +2376,7 @@
    "t": "【カイ／リョウガ】文化放送「稜海しました！超特急QR」",
    "date": "2027-01-25",
    "url": "https://ebidan.jp/schedule/detail/50000405",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s10002381-2027-01-25-lienel",
@@ -451,7 +2387,7 @@
    "t": "【HAPPY BiRTHDAY!】芳賀柊斗",
    "date": "2027-01-25",
    "url": "https://ebidan.jp/schedule/detail/10002381",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001972-2027-01-24-chotokkyu",
@@ -462,7 +2398,7 @@
    "t": "【TAKUYA】NHK総合大河ドラマ「逆賊の幕臣」",
    "date": "2027-01-24",
    "url": "https://ebidan.jp/schedule/detail/50001972",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001960-2027-01-24-milk",
@@ -473,7 +2409,7 @@
    "t": "【佐野勇斗】日本テレビ系 日曜ドラマ「ディアマミー 俺たちの母ちゃんは、殺された。」",
    "date": "2027-01-24",
    "url": "https://ebidan.jp/schedule/detail/50001960",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001913-2027-01-24-chotokkyu",
@@ -484,7 +2420,7 @@
    "t": "【ユーキ】ABEMA「Heads Up Dungeon」",
    "date": "2027-01-24",
    "url": "https://ebidan.jp/schedule/detail/50001913",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001851-2027-01-24-icex",
@@ -495,7 +2431,7 @@
    "t": "【⼭本⿓⼈】ABCテレビ（関西ローカル）ドラマ L「ノイジールームメイト」",
    "date": "2027-01-24",
    "url": "https://ebidan.jp/schedule/detail/50001851",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001850-2027-01-24-icex",
@@ -506,7 +2442,7 @@
    "t": "【⼭本⿓⼈】ABCテレビ（関西ローカル）ドラマ L「ノイジールームメイト」",
    "date": "2027-01-24",
    "url": "https://ebidan.jp/schedule/detail/50001850",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001799-2027-01-24-iiondo",
@@ -517,7 +2453,7 @@
    "t": "【愛知】2nd シングル『ツンデレシピ』発売記念リリースイベント",
    "date": "2027-01-24",
    "url": "https://ebidan.jp/schedule/detail/50001799",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001619-2027-01-24-buddiis",
@@ -528,7 +2464,7 @@
    "t": "【FUMIYA】舞台「地雷グリコ」",
    "date": "2027-01-24",
    "url": "https://ebidan.jp/schedule/detail/50001619",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001543-2027-01-24-icex",
@@ -539,7 +2475,7 @@
    "t": "【関東】8thシングル「ニコニコニコイチ」発売記念リリースイベント",
    "date": "2027-01-24",
    "url": "https://ebidan.jp/schedule/detail/50001543",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50000284-2027-01-24-sakurashimeji",
@@ -550,7 +2486,7 @@
    "t": "【東京】「Sakurashimeji Hall Tour 2027 \"soup\"」追加公演",
    "date": "2027-01-24",
    "url": "https://ebidan.jp/schedule/detail/50000284",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s10001076-2027-01-24-sakurashimeji",
@@ -561,7 +2497,7 @@
    "t": "【HAPPY BiRTHDAY!】田中雅功",
    "date": "2027-01-24",
    "url": "https://ebidan.jp/schedule/detail/10001076",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001840-2027-01-23-icex",
@@ -572,7 +2508,7 @@
    "t": "【八神遼介】ABCテレビ「睨めば恋」",
    "date": "2027-01-23",
    "url": "https://ebidan.jp/schedule/detail/50001840",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001803-2027-01-23-lienel",
@@ -583,7 +2519,7 @@
    "t": "【千葉】メジャー3rdシングル「ラブ！ディスコティック」発売記念イベント",
    "date": "2027-01-23",
    "url": "https://ebidan.jp/schedule/detail/50001803",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001692-2027-01-23-milk",
@@ -594,7 +2530,7 @@
    "t": "【吉田仁人／阿久根温世】東海テレビ・フジテレビ系全国ネット 土ドラ「いま「余生」って言いました？」",
    "date": "2027-01-23",
    "url": "https://ebidan.jp/schedule/detail/50001692",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001692-2027-01-23-icex",
@@ -605,7 +2541,7 @@
    "t": "【吉田仁人／阿久根温世】東海テレビ・フジテレビ系全国ネット 土ドラ「いま「余生」って言いました？」",
    "date": "2027-01-23",
    "url": "https://ebidan.jp/schedule/detail/50001692",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001670-2027-01-23-buddiis",
@@ -616,7 +2552,7 @@
    "t": "【FUMINORI／KEVIN／TAKUYA】CS放送フジテレビNEXT「スパイストラベラー」",
    "date": "2027-01-23",
    "url": "https://ebidan.jp/schedule/detail/50001670",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001618-2027-01-23-buddiis",
@@ -627,7 +2563,7 @@
    "t": "【FUMIYA】舞台「地雷グリコ」",
    "date": "2027-01-23",
    "url": "https://ebidan.jp/schedule/detail/50001618",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001542-2027-01-23-icex",
@@ -638,7 +2574,7 @@
    "t": "【千葉】8thシングル「ニコニコニコイチ」発売記念リリースイベント",
    "date": "2027-01-23",
    "url": "https://ebidan.jp/schedule/detail/50001542",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001457-2027-01-23-lienel",
@@ -649,7 +2585,7 @@
    "t": "【高岡ミロ／森田璃空】日本テレビ ドラマ「花ざかりの君たちへ」",
    "date": "2027-01-23",
    "url": "https://ebidan.jp/schedule/detail/50001457",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001208-2027-01-23-milk",
@@ -660,7 +2596,7 @@
    "t": "TBS「M!LKの爆裂ミッション」",
    "date": "2027-01-23",
    "url": "https://ebidan.jp/schedule/detail/50001208",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001892-2027-01-22-genjibu",
@@ -671,7 +2607,7 @@
    "t": "【武藤潤】テレビ東京「ゆげたつらん」",
    "date": "2027-01-22",
    "url": "https://ebidan.jp/schedule/detail/50001892",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001617-2027-01-22-buddiis",
@@ -682,7 +2618,7 @@
    "t": "【FUMIYA】舞台「地雷グリコ」",
    "date": "2027-01-22",
    "url": "https://ebidan.jp/schedule/detail/50001617",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001809-2027-01-21-genjibu",
@@ -693,7 +2629,7 @@
    "t": "フジテレビ系「STAR」",
    "date": "2027-01-21",
    "url": "https://ebidan.jp/schedule/detail/50001809",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001740-2027-01-21-genjibu",
@@ -704,7 +2640,7 @@
    "t": "【杢代和人】フジテレビ系 新木曜劇場「この世は戦う価値がある」",
    "date": "2027-01-21",
    "url": "https://ebidan.jp/schedule/detail/50001740",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001671-2027-01-21-onenonly",
@@ -715,7 +2651,7 @@
    "t": "【REI】MBS ドラマフィル「そんなに言うなら抱いてやる」",
    "date": "2027-01-21",
    "url": "https://ebidan.jp/schedule/detail/50001671",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001236-2027-01-21-milk",
@@ -726,7 +2662,7 @@
    "t": "【曽野舜太】NHK Eテレ「NHK高校講座 ベーシック英語」",
    "date": "2027-01-21",
    "url": "https://ebidan.jp/schedule/detail/50001236",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50000972-2027-01-21-genjibu",
@@ -737,7 +2673,7 @@
    "t": "テレビ朝日「ゲンジブハウス」",
    "date": "2027-01-21",
    "url": "https://ebidan.jp/schedule/detail/50000972",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50000945-2027-01-21-icex",
@@ -748,7 +2684,7 @@
    "t": "文化放送「ICEx の愛すべきラジオ」",
    "date": "2027-01-21",
    "url": "https://ebidan.jp/schedule/detail/50000945",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50000492-2027-01-21-milk",
@@ -759,7 +2695,7 @@
    "t": "【吉田仁人】文化放送「M!LK 吉田仁人のレコメン！」",
    "date": "2027-01-21",
    "url": "https://ebidan.jp/schedule/detail/50000492",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001940-2027-01-20-milk",
@@ -770,7 +2706,7 @@
    "t": "【山中柔太朗】カンテレ・フジテレビ系全国ネット 水ドラ★イレブン「週刊連載Fの大罪」",
    "date": "2027-01-20",
    "url": "https://ebidan.jp/schedule/detail/50001940",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001939-2027-01-20-milk",
@@ -781,7 +2717,7 @@
    "t": "【山中柔太朗】カンテレ・フジテレビ系全国ネット 水ドラ★イレブン「週刊連載Fの大罪」",
    "date": "2027-01-20",
    "url": "https://ebidan.jp/schedule/detail/50001939",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001879-2027-01-20-onenonly",
@@ -792,7 +2728,7 @@
    "t": "【NAOYA】テレビ東京 ドラマNEXT「逆襲シンデレラ〜毒妹のすべてを奪うまで〜」",
    "date": "2027-01-20",
    "url": "https://ebidan.jp/schedule/detail/50001879",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001832-2027-01-20-genjibu",
@@ -803,7 +2739,7 @@
    "t": "【長野凌大】テレビ東京 ⽔ドラ25「俺たちつき合ってないから」",
    "date": "2027-01-20",
    "url": "https://ebidan.jp/schedule/detail/50001832",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001815-2027-01-20-buddiis",
@@ -814,7 +2750,7 @@
    "t": "【SHOW】テレビ大阪「サレ妻双子、復讐します。」",
    "date": "2027-01-20",
    "url": "https://ebidan.jp/schedule/detail/50001815",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001814-2027-01-20-buddiis",
@@ -825,7 +2761,7 @@
    "t": "【SHOW】テレビ大阪「サレ妻双子、復讐します。」",
    "date": "2027-01-20",
    "url": "https://ebidan.jp/schedule/detail/50001814",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001659-2027-01-20-onenonly",
@@ -836,7 +2772,7 @@
    "t": "【HAYATO／長野凌大】中京テレビ・日本テレビ系 全国ネット 水曜プラチナイトドラマ「昭和だったら私だって結婚できるわ！」",
    "date": "2027-01-20",
    "url": "https://ebidan.jp/schedule/detail/50001659",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001659-2027-01-20-genjibu",
@@ -847,7 +2783,7 @@
    "t": "【HAYATO／長野凌大】中京テレビ・日本テレビ系 全国ネット 水曜プラチナイトドラマ「昭和だったら私だって結婚できるわ！」",
    "date": "2027-01-20",
    "url": "https://ebidan.jp/schedule/detail/50001659",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001115-2027-01-20-sakurashimeji",
@@ -858,7 +2794,7 @@
    "t": "【田中雅功】MBSラジオ「ヤングタウンA水曜日」",
    "date": "2027-01-20",
    "url": "https://ebidan.jp/schedule/detail/50001115",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50000857-2027-01-20-iiondo",
@@ -869,7 +2805,7 @@
    "t": "【HAPPY BiRTHDAY!】守本勝倶",
    "date": "2027-01-20",
    "url": "https://ebidan.jp/schedule/detail/50000857",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50002042-2027-01-19-chotokkyu",
@@ -880,7 +2816,7 @@
    "t": "【カイ】日本テレビ「龍宮城のカリスマの宿題」",
    "date": "2027-01-19",
    "url": "https://ebidan.jp/schedule/detail/50002042",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001632-2027-01-19-superdragon",
@@ -891,7 +2827,7 @@
    "t": "【田中洸希／大倉空人】フジテレビ(関東ローカル)「女優失格」",
    "date": "2027-01-19",
    "url": "https://ebidan.jp/schedule/detail/50001632",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001632-2027-01-19-genjibu",
@@ -902,7 +2838,7 @@
    "t": "【田中洸希／大倉空人】フジテレビ(関東ローカル)「女優失格」",
    "date": "2027-01-19",
    "url": "https://ebidan.jp/schedule/detail/50001632",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50000330-2027-01-19-onenonly",
@@ -913,7 +2849,7 @@
    "t": "FM大阪「ONE N' ONLYの夜ふかしナイトフィーバー！」",
    "date": "2027-01-19",
    "url": "https://ebidan.jp/schedule/detail/50000330",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50002045-2027-01-18-chotokkyu",
@@ -924,7 +2860,7 @@
    "t": "【タカシ】TBS系「ラヴィット！」",
    "date": "2027-01-18",
    "url": "https://ebidan.jp/schedule/detail/50002045",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001764-2027-01-18-onenonly",
@@ -935,7 +2871,7 @@
    "t": "【REI】日本テレビ系 ドラマDEEP「やっとお前が地獄に行くとこ見れるね」",
    "date": "2027-01-18",
    "url": "https://ebidan.jp/schedule/detail/50001764",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50000404-2027-01-18-chotokkyu",
@@ -946,7 +2882,7 @@
    "t": "【カイ／リョウガ】文化放送「稜海しました！超特急QR」",
    "date": "2027-01-18",
    "url": "https://ebidan.jp/schedule/detail/50000404",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001971-2027-01-17-chotokkyu",
@@ -957,7 +2893,7 @@
    "t": "【TAKUYA】NHK総合大河ドラマ「逆賊の幕臣」",
    "date": "2027-01-17",
    "url": "https://ebidan.jp/schedule/detail/50001971",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001959-2027-01-17-milk",
@@ -968,7 +2904,7 @@
    "t": "【佐野勇斗】日本テレビ系 日曜ドラマ「ディアマミー 俺たちの母ちゃんは、殺された。」",
    "date": "2027-01-17",
    "url": "https://ebidan.jp/schedule/detail/50001959",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001912-2027-01-17-chotokkyu",
@@ -979,7 +2915,7 @@
    "t": "【ユーキ】ABEMA「Heads Up Dungeon」",
    "date": "2027-01-17",
    "url": "https://ebidan.jp/schedule/detail/50001912",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001802-2027-01-17-lienel",
@@ -990,7 +2926,7 @@
    "t": "【愛知】メジャー3rdシングル「ラブ！ディスコティック」発売記念イベント",
    "date": "2027-01-17",
    "url": "https://ebidan.jp/schedule/detail/50001802",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001798-2027-01-17-iiondo",
@@ -1001,7 +2937,7 @@
    "t": "【千葉】2nd シングル『ツンデレシピ』発売記念リリースイベント",
    "date": "2027-01-17",
    "url": "https://ebidan.jp/schedule/detail/50001798",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001541-2027-01-17-icex",
@@ -1012,7 +2948,7 @@
    "t": "【大阪】8thシングル「ニコニコニコイチ」発売記念リリースイベント",
    "date": "2027-01-17",
    "url": "https://ebidan.jp/schedule/detail/50001541",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s10005671-2027-01-17-sakurashimeji",
@@ -1023,7 +2959,7 @@
    "t": "【東京】「Sakurashimeji Hall Tour 2027 \"soup\"」",
    "date": "2027-01-17",
    "url": "https://ebidan.jp/schedule/detail/10005671",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s10005652-2027-01-17-milk",
@@ -1034,7 +2970,7 @@
    "t": "【神奈川】M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」",
    "date": "2027-01-17",
    "url": "https://ebidan.jp/schedule/detail/10005652",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50002056-2027-01-16-superdragon",
@@ -1045,7 +2981,7 @@
    "t": "【飯島颯】「KICKOFF TALK 2027」",
    "date": "2027-01-16",
    "url": "https://ebidan.jp/schedule/detail/50002056",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50002026-2027-01-16-iiondo",
@@ -1056,7 +2992,7 @@
    "t": "【千葉】「Yes! 飛び出せ! 僕らの移動教室」リリースイベント",
    "date": "2027-01-16",
    "url": "https://ebidan.jp/schedule/detail/50002026",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001801-2027-01-16-lienel",
@@ -1067,7 +3003,7 @@
    "t": "【大阪】メジャー3rdシングル「ラブ！ディスコティック」発売記念イベント",
    "date": "2027-01-16",
    "url": "https://ebidan.jp/schedule/detail/50001801",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001691-2027-01-16-milk",
@@ -1078,7 +3014,7 @@
    "t": "【吉田仁人／阿久根温世】東海テレビ・フジテレビ系全国ネット 土ドラ「いま「余生」って言いました？」",
    "date": "2027-01-16",
    "url": "https://ebidan.jp/schedule/detail/50001691",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001691-2027-01-16-icex",
@@ -1089,7 +3025,7 @@
    "t": "【吉田仁人／阿久根温世】東海テレビ・フジテレビ系全国ネット 土ドラ「いま「余生」って言いました？」",
    "date": "2027-01-16",
    "url": "https://ebidan.jp/schedule/detail/50001691",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001540-2027-01-16-icex",
@@ -1100,7 +3036,7 @@
    "t": "【大阪】8thシングル「ニコニコニコイチ」発売記念リリースイベント",
    "date": "2027-01-16",
    "url": "https://ebidan.jp/schedule/detail/50001540",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001534-2027-01-16-chotokkyu",
@@ -1111,7 +3047,7 @@
    "t": "【リョウガ／ユーキ】「ハイドアウト404 Vol.9」",
    "date": "2027-01-16",
    "url": "https://ebidan.jp/schedule/detail/50001534",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001456-2027-01-16-lienel",
@@ -1122,7 +3058,7 @@
    "t": "【高岡ミロ／森田璃空】日本テレビ ドラマ「花ざかりの君たちへ」",
    "date": "2027-01-16",
    "url": "https://ebidan.jp/schedule/detail/50001456",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001207-2027-01-16-milk",
@@ -1133,7 +3069,7 @@
    "t": "TBS「M!LKの爆裂ミッション」",
    "date": "2027-01-16",
    "url": "https://ebidan.jp/schedule/detail/50001207",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s10006434-2027-01-16-buddiis",
@@ -1144,7 +3080,7 @@
    "t": "【東京】「BUDDiiS vol.12 Hall Tour - LiMiT -」",
    "date": "2027-01-16",
    "url": "https://ebidan.jp/schedule/detail/10006434",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s10005651-2027-01-16-milk",
@@ -1155,7 +3091,7 @@
    "t": "【神奈川】M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」",
    "date": "2027-01-16",
    "url": "https://ebidan.jp/schedule/detail/10005651",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001891-2027-01-15-genjibu",
@@ -1166,7 +3102,7 @@
    "t": "【武藤潤】テレビ東京「ゆげたつらん」",
    "date": "2027-01-15",
    "url": "https://ebidan.jp/schedule/detail/50001891",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50000887-2027-01-15-iiondo",
@@ -1177,7 +3113,7 @@
    "t": "【HAPPY BiRTHDAY!】大野遥斗",
    "date": "2027-01-15",
    "url": "https://ebidan.jp/schedule/detail/50000887",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s10005650-2027-01-15-milk",
@@ -1188,7 +3124,7 @@
    "t": "【神奈川】M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」",
    "date": "2027-01-15",
    "url": "https://ebidan.jp/schedule/detail/10005650",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001739-2027-01-14-genjibu",
@@ -1199,7 +3135,7 @@
    "t": "【杢代和人】フジテレビ系 新木曜劇場「この世は戦う価値がある」",
    "date": "2027-01-14",
    "url": "https://ebidan.jp/schedule/detail/50001739",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001235-2027-01-14-milk",
@@ -1210,7 +3146,7 @@
    "t": "【曽野舜太】NHK Eテレ「NHK高校講座 ベーシック英語」",
    "date": "2027-01-14",
    "url": "https://ebidan.jp/schedule/detail/50001235",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001044-2027-01-14-lienel",
@@ -1221,7 +3157,7 @@
    "t": "「Sanrio Kawaii Me Live! リリース記念ライブ」",
    "date": "2027-01-14",
    "url": "https://ebidan.jp/schedule/detail/50001044",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50000971-2027-01-14-genjibu",
@@ -1232,7 +3168,7 @@
    "t": "テレビ朝日「ゲンジブハウス」",
    "date": "2027-01-14",
    "url": "https://ebidan.jp/schedule/detail/50000971",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50000944-2027-01-14-icex",
@@ -1243,7 +3179,7 @@
    "t": "文化放送「ICEx の愛すべきラジオ」",
    "date": "2027-01-14",
    "url": "https://ebidan.jp/schedule/detail/50000944",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50000491-2027-01-14-milk",
@@ -1254,7 +3190,7 @@
    "t": "【吉田仁人】文化放送「M!LK 吉田仁人のレコメン！」",
    "date": "2027-01-14",
    "url": "https://ebidan.jp/schedule/detail/50000491",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001938-2027-01-13-milk",
@@ -1265,7 +3201,7 @@
    "t": "【山中柔太朗】カンテレ・フジテレビ系全国ネット 水ドラ★イレブン「週刊連載Fの大罪」",
    "date": "2027-01-13",
    "url": "https://ebidan.jp/schedule/detail/50001938",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001937-2027-01-13-milk",
@@ -1276,7 +3212,7 @@
    "t": "【山中柔太朗】カンテレ・フジテレビ系全国ネット 水ドラ★イレブン「週刊連載Fの大罪」",
    "date": "2027-01-13",
    "url": "https://ebidan.jp/schedule/detail/50001937",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001878-2027-01-13-onenonly",
@@ -1287,7 +3223,7 @@
    "t": "【NAOYA】テレビ東京 ドラマNEXT「逆襲シンデレラ〜毒妹のすべてを奪うまで〜」",
    "date": "2027-01-13",
    "url": "https://ebidan.jp/schedule/detail/50001878",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001831-2027-01-13-genjibu",
@@ -1298,7 +3234,7 @@
    "t": "【長野凌大】テレビ東京 ⽔ドラ25「俺たちつき合ってないから」",
    "date": "2027-01-13",
    "url": "https://ebidan.jp/schedule/detail/50001831",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001813-2027-01-13-buddiis",
@@ -1309,7 +3245,7 @@
    "t": "【SHOW】テレビ大阪「サレ妻双子、復讐します。」",
    "date": "2027-01-13",
    "url": "https://ebidan.jp/schedule/detail/50001813",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001812-2027-01-13-buddiis",
@@ -1320,7 +3256,7 @@
    "t": "【SHOW】テレビ大阪「サレ妻双子、復讐します。」",
    "date": "2027-01-13",
    "url": "https://ebidan.jp/schedule/detail/50001812",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001658-2027-01-13-onenonly",
@@ -1331,7 +3267,7 @@
    "t": "【HAYATO／長野凌大】中京テレビ・日本テレビ系 全国ネット 水曜プラチナイトドラマ「昭和だったら私だって結婚できるわ！」",
    "date": "2027-01-13",
    "url": "https://ebidan.jp/schedule/detail/50001658",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001658-2027-01-13-genjibu",
@@ -1342,7 +3278,7 @@
    "t": "【HAYATO／長野凌大】中京テレビ・日本テレビ系 全国ネット 水曜プラチナイトドラマ「昭和だったら私だって結婚できるわ！」",
    "date": "2027-01-13",
    "url": "https://ebidan.jp/schedule/detail/50001658",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001114-2027-01-13-sakurashimeji",
@@ -1353,7 +3289,7 @@
    "t": "【田中雅功】MBSラジオ「ヤングタウンA水曜日」",
    "date": "2027-01-13",
    "url": "https://ebidan.jp/schedule/detail/50001114",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50002041-2027-01-12-chotokkyu",
@@ -1364,7 +3300,7 @@
    "t": "【カイ】日本テレビ「龍宮城のカリスマの宿題」",
    "date": "2027-01-12",
    "url": "https://ebidan.jp/schedule/detail/50002041",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001934-2027-01-12-milk",
@@ -1375,7 +3311,7 @@
    "t": "【塩﨑太智】TBS系 火曜ドラマ「焼肉の女 綾門寺赤奈」",
    "date": "2027-01-12",
    "url": "https://ebidan.jp/schedule/detail/50001934",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001631-2027-01-12-superdragon",
@@ -1386,7 +3322,7 @@
    "t": "【田中洸希／大倉空人】フジテレビ(関東ローカル)「女優失格」",
    "date": "2027-01-12",
    "url": "https://ebidan.jp/schedule/detail/50001631",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001631-2027-01-12-genjibu",
@@ -1397,7 +3333,7 @@
    "t": "【田中洸希／大倉空人】フジテレビ(関東ローカル)「女優失格」",
    "date": "2027-01-12",
    "url": "https://ebidan.jp/schedule/detail/50001631",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50000329-2027-01-12-onenonly",
@@ -1408,7 +3344,7 @@
    "t": "FM大阪「ONE N' ONLYの夜ふかしナイトフィーバー！」",
    "date": "2027-01-12",
    "url": "https://ebidan.jp/schedule/detail/50000329",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50002044-2027-01-11-chotokkyu",
@@ -1419,7 +3355,8 @@
    "t": "【タカシ】TBS系「ラヴィット！」",
    "date": "2027-01-11",
    "url": "https://ebidan.jp/schedule/detail/50002044",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z",
+   "time": "08:00"
   },
   {
    "id": "s50001797-2027-01-11-iiondo",
@@ -1430,7 +3367,7 @@
    "t": "【大阪】2nd シングル『ツンデレシピ』発売記念リリースイベント",
    "date": "2027-01-11",
    "url": "https://ebidan.jp/schedule/detail/50001797",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001763-2027-01-11-onenonly",
@@ -1441,7 +3378,8 @@
    "t": "【REI】日本テレビ系 ドラマDEEP「やっとお前が地獄に行くとこ見れるね」",
    "date": "2027-01-11",
    "url": "https://ebidan.jp/schedule/detail/50001763",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z",
+   "time": "24:24"
   },
   {
    "id": "s50001539-2027-01-11-icex",
@@ -1452,7 +3390,8 @@
    "t": "【愛知】8thシングル「ニコニコニコイチ」発売記念リリースイベント",
    "date": "2027-01-11",
    "url": "https://ebidan.jp/schedule/detail/50001539",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z",
+   "time": "14:00"
   },
   {
    "id": "s50001043-2027-01-11-lienel",
@@ -1463,7 +3402,8 @@
    "t": "【大阪】「Lienel New Year Party 〜あけおめ2027〜」",
    "date": "2027-01-11",
    "url": "https://ebidan.jp/schedule/detail/50001043",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z",
+   "time": "13:00"
   },
   {
    "id": "s50000403-2027-01-11-chotokkyu",
@@ -1474,7 +3414,8 @@
    "t": "【カイ／リョウガ】文化放送「稜海しました！超特急QR」",
    "date": "2027-01-11",
    "url": "https://ebidan.jp/schedule/detail/50000403",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z",
+   "time": "25:30"
   },
   {
    "id": "s10005670-2027-01-11-sakurashimeji",
@@ -1485,7 +3426,8 @@
    "t": "【大阪】「Sakurashimeji Hall Tour 2027 \"soup\"」」",
    "date": "2027-01-11",
    "url": "https://ebidan.jp/schedule/detail/10005670",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z",
+   "time": "16:15"
   },
   {
    "id": "s50001970-2027-01-10-chotokkyu",
@@ -1496,7 +3438,7 @@
    "t": "【TAKUYA】NHK総合大河ドラマ「逆賊の幕臣」",
    "date": "2027-01-10",
    "url": "https://ebidan.jp/schedule/detail/50001970",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "20:00"
   },
   {
@@ -1508,7 +3450,7 @@
    "t": "【ユーキ】ABEMA「Heads Up Dungeon」",
    "date": "2027-01-10",
    "url": "https://ebidan.jp/schedule/detail/50001911",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "22:00"
   },
   {
@@ -1520,7 +3462,7 @@
    "t": "【広島】8thシングル「ニコニコニコイチ」発売記念リリースイベント",
    "date": "2027-01-10",
    "url": "https://ebidan.jp/schedule/detail/50001538",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "14:00"
   },
   {
@@ -1532,7 +3474,7 @@
    "t": "【リョウガ／ユーキ】TOKYO MX「サバンナ高橋の、サウナの神さま」",
    "date": "2027-01-09",
    "url": "https://ebidan.jp/schedule/detail/50001889",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "18:00"
   },
   {
@@ -1544,7 +3486,7 @@
    "t": "【FUMINORI／もーりーしゅーと】「SDGs推進 TGC しずおか 2027」",
    "date": "2027-01-09",
    "url": "https://ebidan.jp/schedule/detail/50001872",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "12:30"
   },
   {
@@ -1556,7 +3498,7 @@
    "t": "【東京】2nd シングル『ツンデレシピ』発売記念リリースイベント",
    "date": "2027-01-09",
    "url": "https://ebidan.jp/schedule/detail/50001796",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001690-2027-01-09-milk",
@@ -1567,7 +3509,7 @@
    "t": "【吉田仁人／阿久根温世】東海テレビ・フジテレビ系全国ネット 土ドラ「いま「余生」って言いました？」",
    "date": "2027-01-09",
    "url": "https://ebidan.jp/schedule/detail/50001690",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "23:40"
   },
   {
@@ -1579,7 +3521,7 @@
    "t": "【吉田仁人／阿久根温世】東海テレビ・フジテレビ系全国ネット 土ドラ「いま「余生」って言いました？」",
    "date": "2027-01-09",
    "url": "https://ebidan.jp/schedule/detail/50001690",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "23:40"
   },
   {
@@ -1591,7 +3533,7 @@
    "t": "【福岡】8thシングル「ニコニコニコイチ」発売記念リリースイベント",
    "date": "2027-01-09",
    "url": "https://ebidan.jp/schedule/detail/50001537",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "14:00"
   },
   {
@@ -1603,7 +3545,7 @@
    "t": "【飯島颯／小泉光咲】「SDGs推進 TGC しずおか 2027」",
    "date": "2027-01-09",
    "url": "https://ebidan.jp/schedule/detail/50001519",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "12:30"
   },
   {
@@ -1615,7 +3557,7 @@
    "t": "【飯島颯／小泉光咲】「SDGs推進 TGC しずおか 2027」",
    "date": "2027-01-09",
    "url": "https://ebidan.jp/schedule/detail/50001519",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "12:30"
   },
   {
@@ -1627,7 +3569,7 @@
    "t": "【桜木雅哉】「桜木雅哉 “20th”カレンダーブック/ MASAYA SAKURAGI “20th”calendar book」",
    "date": "2027-01-09",
    "url": "https://ebidan.jp/schedule/detail/50001471",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001455-2027-01-09-lienel",
@@ -1638,7 +3580,7 @@
    "t": "【高岡ミロ／森田璃空】日本テレビ ドラマ「花ざかりの君たちへ」",
    "date": "2027-01-09",
    "url": "https://ebidan.jp/schedule/detail/50001455",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "14:30"
   },
   {
@@ -1650,7 +3592,7 @@
    "t": "TBS「M!LKの爆裂ミッション」",
    "date": "2027-01-09",
    "url": "https://ebidan.jp/schedule/detail/50001206",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "14:00"
   },
   {
@@ -1662,7 +3604,7 @@
    "t": "【東京】「Lienel New Year Party 〜あけおめ2027〜」",
    "date": "2027-01-09",
    "url": "https://ebidan.jp/schedule/detail/50001042",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s3002525-2027-01-09-genjibu",
@@ -1673,7 +3615,7 @@
    "t": "【桜木雅哉】『桜木雅哉 20th カレンダーブック／MASAYA SAKURAGI 20th calendar book』",
    "date": "2027-01-09",
    "url": "https://ebidan.jp/schedule/detail/3002525",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50002028-2027-01-08-milk",
@@ -1684,7 +3626,7 @@
    "t": "【塩﨑太智】TBS系「知識の扉よ開け！ドア×ドアクエスト 4時間SP」",
    "date": "2027-01-08",
    "url": "https://ebidan.jp/schedule/detail/50002028",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "19:00"
   },
   {
@@ -1696,7 +3638,7 @@
    "t": "【武藤潤】テレビ東京「ゆげたつらん」",
    "date": "2027-01-08",
    "url": "https://ebidan.jp/schedule/detail/50001890",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "24:12"
   },
   {
@@ -1708,7 +3650,7 @@
    "t": "【杢代和人】フジテレビ系 新木曜劇場「この世は戦う価値がある」",
    "date": "2027-01-07",
    "url": "https://ebidan.jp/schedule/detail/50001738",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "22:00"
   },
   {
@@ -1720,7 +3662,7 @@
    "t": "【曽野舜太】NHK Eテレ「NHK高校講座 ベーシック英語」",
    "date": "2027-01-07",
    "url": "https://ebidan.jp/schedule/detail/50001234",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "10:20"
   },
   {
@@ -1732,7 +3674,7 @@
    "t": "テレビ朝日「ゲンジブハウス」",
    "date": "2027-01-07",
    "url": "https://ebidan.jp/schedule/detail/50000970",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "26:20"
   },
   {
@@ -1744,7 +3686,7 @@
    "t": "文化放送「ICEx の愛すべきラジオ」",
    "date": "2027-01-07",
    "url": "https://ebidan.jp/schedule/detail/50000943",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "25:30"
   },
   {
@@ -1756,7 +3698,7 @@
    "t": "【吉田仁人】文化放送「M!LK 吉田仁人のレコメン！」",
    "date": "2027-01-07",
    "url": "https://ebidan.jp/schedule/detail/50000490",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "22:00"
   },
   {
@@ -1768,7 +3710,7 @@
    "t": "【千葉】「Yes! 飛び出せ! 僕らの移動教室」リリースイベント",
    "date": "2027-01-06",
    "url": "https://ebidan.jp/schedule/detail/50002025",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50001936-2027-01-06-milk",
@@ -1779,7 +3721,7 @@
    "t": "【山中柔太朗】カンテレ・フジテレビ系全国ネット 水ドラ★イレブン「週刊連載Fの大罪」",
    "date": "2027-01-06",
    "url": "https://ebidan.jp/schedule/detail/50001936",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "23:00"
   },
   {
@@ -1791,7 +3733,7 @@
    "t": "【山中柔太朗】カンテレ・フジテレビ系全国ネット 水ドラ★イレブン「週刊連載Fの大罪」",
    "date": "2027-01-06",
    "url": "https://ebidan.jp/schedule/detail/50001935",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "23:00"
   },
   {
@@ -1803,7 +3745,7 @@
    "t": "【NAOYA】テレビ東京 ドラマNEXT「逆襲シンデレラ〜毒妹のすべてを奪うまで〜」",
    "date": "2027-01-06",
    "url": "https://ebidan.jp/schedule/detail/50001877",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "24:30"
   },
   {
@@ -1815,7 +3757,7 @@
    "t": "【長野凌大】テレビ東京 ⽔ドラ25「俺たちつき合ってないから」",
    "date": "2027-01-06",
    "url": "https://ebidan.jp/schedule/detail/50001830",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "25:00"
   },
   {
@@ -1827,7 +3769,7 @@
    "t": "【SHOW】テレビ大阪「サレ妻双子、復讐します。」",
    "date": "2027-01-06",
    "url": "https://ebidan.jp/schedule/detail/50001811",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "24:00"
   },
   {
@@ -1839,7 +3781,7 @@
    "t": "【SHOW】テレビ大阪「サレ妻双子、復讐します。」",
    "date": "2027-01-06",
    "url": "https://ebidan.jp/schedule/detail/50001810",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "24:00"
   },
   {
@@ -1851,7 +3793,7 @@
    "t": "【HAYATO／長野凌大】中京テレビ・日本テレビ系 全国ネット 水曜プラチナイトドラマ「昭和だったら私だって結婚できるわ！」",
    "date": "2027-01-06",
    "url": "https://ebidan.jp/schedule/detail/50001657",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "24:24"
   },
   {
@@ -1863,7 +3805,7 @@
    "t": "【HAYATO／長野凌大】中京テレビ・日本テレビ系 全国ネット 水曜プラチナイトドラマ「昭和だったら私だって結婚できるわ！」",
    "date": "2027-01-06",
    "url": "https://ebidan.jp/schedule/detail/50001657",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "24:24"
   },
   {
@@ -1875,7 +3817,7 @@
    "t": "【田中雅功】MBSラジオ「ヤングタウンA水曜日」",
    "date": "2027-01-06",
    "url": "https://ebidan.jp/schedule/detail/50001113",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "23:30"
   },
   {
@@ -1887,7 +3829,7 @@
    "t": "【東京】ファンクラブイベント「ICEx COOLer WORLD Vol.3」",
    "date": "2027-01-06",
    "url": "https://ebidan.jp/schedule/detail/50000209",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "14:00"
   },
   {
@@ -1899,7 +3841,7 @@
    "t": "【カイ】日本テレビ「龍宮城のカリスマの宿題」",
    "date": "2027-01-05",
    "url": "https://ebidan.jp/schedule/detail/50002040",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "24:59"
   },
   {
@@ -1911,7 +3853,7 @@
    "t": "【田中洸希／大倉空人】フジテレビ(関東ローカル)「女優失格」",
    "date": "2027-01-05",
    "url": "https://ebidan.jp/schedule/detail/50001630",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "25:55"
   },
   {
@@ -1923,7 +3865,7 @@
    "t": "【田中洸希／大倉空人】フジテレビ(関東ローカル)「女優失格」",
    "date": "2027-01-05",
    "url": "https://ebidan.jp/schedule/detail/50001630",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "25:55"
   },
   {
@@ -1935,7 +3877,7 @@
    "t": "FM大阪「ONE N' ONLYの夜ふかしナイトフィーバー！」",
    "date": "2027-01-05",
    "url": "https://ebidan.jp/schedule/detail/50000328",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "25:00"
   },
   {
@@ -1947,7 +3889,7 @@
    "t": "【東京】ファンクラブイベント「ICEx COOLer WORLD Vol.3」",
    "date": "2027-01-05",
    "url": "https://ebidan.jp/schedule/detail/50000208",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "14:00"
   },
   {
@@ -1959,7 +3901,7 @@
    "t": "【山中柔太朗／吉田仁人】フジテレビ系「新ドラマ人気番組対抗 クイズドレミファドン 50周年記念新春の祭典！元気になる昭和平成令和の名曲 国民ランキング大発表SP」",
    "date": "2027-01-04",
    "url": "https://ebidan.jp/schedule/detail/50002039",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "18:30"
   },
   {
@@ -1971,7 +3913,7 @@
    "t": "【REI】日本テレビ系 ドラマDEEP「やっとお前が地獄に行くとこ見れるね」",
    "date": "2027-01-04",
    "url": "https://ebidan.jp/schedule/detail/50001762",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "24:24"
   },
   {
@@ -1983,7 +3925,7 @@
    "t": "【カイ／リョウガ】文化放送「稜海しました！超特急QR」",
    "date": "2027-01-04",
    "url": "https://ebidan.jp/schedule/detail/50000402",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "25:30"
   },
   {
@@ -1995,7 +3937,7 @@
    "t": "【塩﨑太智／曽野舜太】TBS「バナナマンのせっかくグルメ！！新春SP」",
    "date": "2027-01-03",
    "url": "https://ebidan.jp/schedule/detail/50002038",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "17:00"
   },
   {
@@ -2007,7 +3949,7 @@
    "t": "【ユーキ】ABEMA「Heads Up Dungeon」",
    "date": "2027-01-03",
    "url": "https://ebidan.jp/schedule/detail/50001910",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "22:00"
   },
   {
@@ -2019,7 +3961,7 @@
    "t": "テレビ東京「大正製薬presents プレミアMelodiX! スペシャル2027」",
    "date": "2027-01-03",
    "url": "https://ebidan.jp/schedule/detail/50001876",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "23:45"
   },
   {
@@ -2031,7 +3973,7 @@
    "t": "日本テレビ「ザッツM!LK」",
    "date": "2027-01-03",
    "url": "https://ebidan.jp/schedule/detail/50001667",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "22:45"
   },
   {
@@ -2043,7 +3985,7 @@
    "t": "【山中柔太朗】フジテレビ「爆笑レッドカーペット～笑う門には満点大笑い！最新ショートネタ大連発SP～」",
    "date": "2027-01-02",
    "url": "https://ebidan.jp/schedule/detail/50002037",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "18:25"
   },
   {
@@ -2055,7 +3997,7 @@
    "t": "TBS系「ニノなのに 新春3時間SP」",
    "date": "2027-01-02",
    "url": "https://ebidan.jp/schedule/detail/50001737",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "21:00"
   },
   {
@@ -2067,7 +4009,7 @@
    "t": "【高岡ミロ／森田璃空】日本テレビ ドラマ「花ざかりの君たちへ」",
    "date": "2027-01-02",
    "url": "https://ebidan.jp/schedule/detail/50001454",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "14:30"
   },
   {
@@ -2079,7 +4021,7 @@
    "t": "TBS「M!LKの爆裂ミッション」",
    "date": "2027-01-02",
    "url": "https://ebidan.jp/schedule/detail/50001205",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "14:00"
   },
   {
@@ -2091,7 +4033,7 @@
    "t": "【HAPPY BiRTHDAY!】REI",
    "date": "2027-01-02",
    "url": "https://ebidan.jp/schedule/detail/10001433",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s10000652-2027-01-02-chotokkyu",
@@ -2102,7 +4044,7 @@
    "t": "【HAPPY BiRTHDAY!】ユーキ",
    "date": "2027-01-02",
    "url": "https://ebidan.jp/schedule/detail/10000652",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "s50002057-2027-01-01-onenonly",
@@ -2113,7 +4055,7 @@
    "t": "フジテレビ系「突然ですが占ってもいいですか？新春2時間SP」",
    "date": "2027-01-01",
    "url": "https://ebidan.jp/schedule/detail/50002057",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "24:10"
   },
   {
@@ -2125,7 +4067,7 @@
    "t": "【塩﨑太智】テレビ朝日「新春!朝まで帰れま10 大人気ファミレス&牛丼チェーンに今旬芸能人が挑戦SP」",
    "date": "2027-01-01",
    "url": "https://ebidan.jp/schedule/detail/50002036",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "25:25"
   },
   {
@@ -2137,7 +4079,7 @@
    "t": "【塩﨑太智】NHK総合「新年!福めぐりニッポン」",
    "date": "2027-01-01",
    "url": "https://ebidan.jp/schedule/detail/50002035",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "07:20"
   },
   {
@@ -2149,7 +4091,7 @@
    "t": "【武田創世】フジテレビ系「クイズ＄ミリオネア」",
    "date": "2027-01-01",
    "url": "https://ebidan.jp/schedule/detail/50002034",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "17:00"
   },
   {
@@ -2161,7 +4103,7 @@
    "t": "【塩﨑太智】フジテレビ「有吉弘行の超なるほど！ザ・ワールド」",
    "date": "2027-01-01",
    "url": "https://ebidan.jp/schedule/detail/50002023",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "21:30"
   },
   {
@@ -2173,7 +4115,7 @@
    "t": "【杢代和人】TBS「バナナサンド 2027元日SP」",
    "date": "2027-01-01",
    "url": "https://ebidan.jp/schedule/detail/50001930",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "17:00"
   },
   {
@@ -2185,7 +4127,7 @@
    "t": "【塩﨑太智】フジテレビ「クイズ＄ミリオネア」",
    "date": "2027-01-01",
    "url": "https://ebidan.jp/schedule/detail/50001904",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "17:00"
   },
   {
@@ -2197,7 +4139,7 @@
    "t": "TBS「M!LKの爆裂ミッション」",
    "date": "2027-01-01",
    "url": "https://ebidan.jp/schedule/detail/50001788",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "16:00"
   },
   {
@@ -2209,7 +4151,7 @@
    "t": "TBS「バナナサンド 2027元日SP」",
    "date": "2027-01-01",
    "url": "https://ebidan.jp/schedule/detail/50001736",
-   "seen": "2026-12-31T10:39:09.109Z",
+   "seen": "2026-12-31T18:38:41.237Z",
    "time": "17:00"
   },
   {
@@ -2221,7 +4163,7 @@
    "t": "【HAPPY BiRTHDAY!】SHOW",
    "date": "2027-01-01",
    "url": "https://ebidan.jp/schedule/detail/10001674",
-   "seen": "2026-12-31T10:39:09.109Z"
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "ytuas5R2dOX-M",
@@ -2244,6 +4186,17 @@
    "url": "https://www.youtube.com/watch?v=MeZtR-Gpk3k",
    "yt": "MeZtR-Gpk3k",
    "seen": "2026-12-31T10:39:09.109Z"
+  },
+  {
+   "id": "yt5hAfCCaeUxg",
+   "kind": "video",
+   "g": "milk",
+   "cat": "media",
+   "t": "M!LKとみんなで寝正月2027",
+   "date": "2026-12-31",
+   "url": "https://www.youtube.com/watch?v=5hAfCCaeUxg",
+   "yt": "5hAfCCaeUxg",
+   "seen": "2026-12-31T18:38:41.237Z"
   },
   {
    "id": "yt0OwiETQGX8M",
@@ -2764,61 +4717,6 @@
    "url": "https://www.youtube.com/watch?v=a3_aISzPYr0",
    "yt": "a3_aISzPYr0",
    "seen": "2026-12-28T20:46:20.074Z"
-  },
-  {
-   "id": "s50001933-2026-12-28-onenonly",
-   "kind": "schedule",
-   "g": "onenonly",
-   "cat": "media",
-   "label": "TV",
-   "t": "【HAYATO】読売テレビ・日本テレビ系全国ネット「閉じ込めサバイバル The Walls」",
-   "date": "2026-12-28",
-   "url": "https://ebidan.jp/schedule/detail/50001933",
-   "seen": "2026-12-31T10:39:09.109Z"
-  },
-  {
-   "id": "s50001761-2026-12-28-milk",
-   "kind": "schedule",
-   "g": "milk",
-   "cat": "media",
-   "label": "TV",
-   "t": "日本テレビ系「発表！今年イチバン聴いた歌〜年間ミュージックアワード2026〜」",
-   "date": "2026-12-28",
-   "url": "https://ebidan.jp/schedule/detail/50001761",
-   "seen": "2026-12-31T10:39:09.109Z"
-  },
-  {
-   "id": "s50000729-2026-12-28-genjibu",
-   "kind": "schedule",
-   "g": "genjibu",
-   "cat": "event",
-   "label": "LiVE&EVENT",
-   "t": "【京都】5thシングル「ラブリーズン」リリース記念特典会",
-   "date": "2026-12-28",
-   "url": "https://ebidan.jp/schedule/detail/50000729",
-   "seen": "2026-12-31T10:39:09.109Z"
-  },
-  {
-   "id": "s50000542-2026-12-28-chotokkyu",
-   "kind": "schedule",
-   "g": "chotokkyu",
-   "cat": "media",
-   "label": "TV",
-   "t": "「VS.超特急」",
-   "date": "2026-12-28",
-   "url": "https://ebidan.jp/schedule/detail/50000542",
-   "seen": "2026-12-31T10:39:09.109Z"
-  },
-  {
-   "id": "s50000401-2026-12-28-chotokkyu",
-   "kind": "schedule",
-   "g": "chotokkyu",
-   "cat": "media",
-   "label": "RADiO",
-   "t": "【カイ／リョウガ】文化放送「稜海しました！超特急QR」",
-   "date": "2026-12-28",
-   "url": "https://ebidan.jp/schedule/detail/50000401",
-   "seen": "2026-12-31T10:39:09.109Z"
   },
   {
    "id": "n9100982-sakurashimeji",
@@ -11203,382 +13101,6 @@
    "date": "2026-11-16",
    "url": "https://www.youtube.com/watch?v=efld-Hryg_E",
    "yt": "efld-Hryg_E",
-   "seen": "2026-11-16T18:24:34.805Z"
-  },
-  {
-   "id": "x2122449633553318225",
-   "kind": "x",
-   "g": "buddiis",
-   "cat": "release",
-   "t": "",
-   "author": "buddiis",
-   "date": "2026-11-16",
-   "url": "https://x.com/buddiis/status/2122449633553318225",
-   "seen": "2026-11-17T02:03:41.635Z"
-  },
-  {
-   "id": "x2122344852721643523",
-   "kind": "x",
-   "g": "onenonly",
-   "cat": "media",
-   "t": "",
-   "author": "onenonly_tokyo",
-   "date": "2026-11-16",
-   "url": "https://x.com/onenonly_tokyo/status/2122344852721643523",
-   "seen": "2026-11-16T18:24:46.925Z"
-  },
-  {
-   "id": "x2122341766745698467",
-   "kind": "x",
-   "g": "lienel",
-   "cat": "media",
-   "t": "",
-   "author": "Lienel_official",
-   "date": "2026-11-16",
-   "url": "https://x.com/Lienel_official/status/2122341766745698467",
-   "seen": "2026-11-16T18:24:46.925Z"
-  },
-  {
-   "id": "x2122341170101858706",
-   "kind": "x",
-   "g": "lienel",
-   "cat": "other",
-   "t": "",
-   "author": "Lienel_official",
-   "date": "2026-11-16",
-   "url": "https://x.com/Lienel_official/status/2122341170101858706",
-   "seen": "2026-11-16T18:24:46.925Z"
-  },
-  {
-   "id": "x2122339055165902890",
-   "kind": "x",
-   "g": "lienel",
-   "cat": "other",
-   "t": "",
-   "author": "Lienel_official",
-   "date": "2026-11-16",
-   "url": "https://x.com/Lienel_official/status/2122339055165902890",
-   "seen": "2026-11-16T18:24:46.925Z"
-  },
-  {
-   "id": "x2122328837145161994",
-   "kind": "x",
-   "g": "milk",
-   "cat": "media",
-   "t": "",
-   "author": "milk_info",
-   "date": "2026-11-16",
-   "url": "https://x.com/milk_info/status/2122328837145161994",
-   "seen": "2026-11-16T18:24:46.925Z"
-  },
-  {
-   "id": "x2122322545101697101",
-   "kind": "x",
-   "g": "superdragon",
-   "cat": "other",
-   "t": "",
-   "author": "Supdra_staff",
-   "date": "2026-11-16",
-   "url": "https://x.com/Supdra_staff/status/2122322545101697101",
-   "seen": "2026-11-16T18:24:46.925Z"
-  },
-  {
-   "id": "x2122321424086126606",
-   "kind": "x",
-   "g": "superdragon",
-   "cat": "other",
-   "t": "",
-   "author": "Supdra_staff",
-   "date": "2026-11-16",
-   "url": "https://x.com/Supdra_staff/status/2122321424086126606",
-   "seen": "2026-11-16T18:24:46.925Z"
-  },
-  {
-   "id": "x2122321289469948252",
-   "kind": "x",
-   "g": "chotokkyu",
-   "cat": "media",
-   "t": "",
-   "author": "sd_bt",
-   "date": "2026-11-16",
-   "url": "https://x.com/sd_bt/status/2122321289469948252",
-   "seen": "2026-11-16T18:24:46.925Z"
-  },
-  {
-   "id": "x2122317512033583506",
-   "kind": "x",
-   "g": "chotokkyu",
-   "cat": "media",
-   "t": "",
-   "author": "sd_bt",
-   "date": "2026-11-16",
-   "url": "https://x.com/sd_bt/status/2122317512033583506",
-   "seen": "2026-11-16T18:24:46.925Z"
-  },
-  {
-   "id": "x2122317034805686636",
-   "kind": "x",
-   "g": "lienel",
-   "cat": "other",
-   "t": "",
-   "author": "Lienel_official",
-   "date": "2026-11-16",
-   "url": "https://x.com/Lienel_official/status/2122317034805686636",
-   "seen": "2026-11-16T18:24:46.925Z"
-  },
-  {
-   "id": "x2122316460559421494",
-   "kind": "x",
-   "g": "icex",
-   "cat": "other",
-   "t": "",
-   "author": "ICEx_official",
-   "date": "2026-11-16",
-   "url": "https://x.com/ICEx_official/status/2122316460559421494",
-   "seen": "2026-11-16T18:24:46.925Z"
-  },
-  {
-   "id": "x2122314344595955713",
-   "kind": "x",
-   "g": "onenonly",
-   "cat": "event",
-   "t": "",
-   "author": "onenonly_tokyo",
-   "date": "2026-11-16",
-   "url": "https://x.com/onenonly_tokyo/status/2122314344595955713",
-   "seen": "2026-11-16T18:24:46.925Z"
-  },
-  {
-   "id": "x2122308069334077914",
-   "kind": "x",
-   "g": "superdragon",
-   "cat": "media",
-   "t": "",
-   "author": "Supdra_staff",
-   "date": "2026-11-16",
-   "url": "https://x.com/Supdra_staff/status/2122308069334077914",
-   "seen": "2026-11-16T18:24:46.925Z"
-  },
-  {
-   "id": "x2122307229361614939",
-   "kind": "x",
-   "g": "chotokkyu",
-   "cat": "event",
-   "t": "",
-   "author": "sd_bt",
-   "date": "2026-11-16",
-   "url": "https://x.com/sd_bt/status/2122307229361614939",
-   "seen": "2026-11-16T18:24:46.925Z"
-  },
-  {
-   "id": "x2122306189887516674",
-   "kind": "x",
-   "g": "sakurashimeji",
-   "cat": "media",
-   "t": "",
-   "author": "sakurashimeji",
-   "date": "2026-11-16",
-   "url": "https://x.com/sakurashimeji/status/2122306189887516674",
-   "seen": "2026-11-16T18:24:46.925Z"
-  },
-  {
-   "id": "x2122302413147373726",
-   "kind": "x",
-   "g": "iiondo",
-   "cat": "other",
-   "t": "",
-   "author": "iiondo_official",
-   "date": "2026-11-16",
-   "url": "https://x.com/iiondo_official/status/2122302413147373726",
-   "seen": "2026-11-16T18:24:46.925Z"
-  },
-  {
-   "id": "x2122300687812018276",
-   "kind": "x",
-   "g": "onenonly",
-   "cat": "event",
-   "t": "",
-   "author": "onenonly_tokyo",
-   "date": "2026-11-16",
-   "url": "https://x.com/onenonly_tokyo/status/2122300687812018276",
-   "seen": "2026-11-16T18:24:46.925Z"
-  },
-  {
-   "id": "x2122300621659459607",
-   "kind": "x",
-   "g": "milk",
-   "cat": "other",
-   "t": "",
-   "author": "milk_info",
-   "date": "2026-11-16",
-   "url": "https://x.com/milk_info/status/2122300621659459607",
-   "seen": "2026-11-16T18:24:46.925Z"
-  },
-  {
-   "id": "x2122300617318384050",
-   "kind": "x",
-   "g": "onenonly",
-   "cat": "event",
-   "t": "",
-   "author": "onenonly_tokyo",
-   "date": "2026-11-16",
-   "url": "https://x.com/onenonly_tokyo/status/2122300617318384050",
-   "seen": "2026-11-16T18:24:46.925Z"
-  },
-  {
-   "id": "x2122300484597993821",
-   "kind": "x",
-   "g": "onenonly",
-   "cat": "event",
-   "t": "",
-   "author": "onenonly_tokyo",
-   "date": "2026-11-16",
-   "url": "https://x.com/onenonly_tokyo/status/2122300484597993821",
-   "seen": "2026-11-16T18:24:46.925Z"
-  },
-  {
-   "id": "x2122300413898809642",
-   "kind": "x",
-   "g": "onenonly",
-   "cat": "event",
-   "t": "",
-   "author": "onenonly_tokyo",
-   "date": "2026-11-16",
-   "url": "https://x.com/onenonly_tokyo/status/2122300413898809642",
-   "seen": "2026-11-16T18:24:46.925Z"
-  },
-  {
-   "id": "x2122300374724038917",
-   "kind": "x",
-   "g": "onenonly",
-   "cat": "event",
-   "t": "",
-   "author": "onenonly_tokyo",
-   "date": "2026-11-16",
-   "url": "https://x.com/onenonly_tokyo/status/2122300374724038917",
-   "seen": "2026-11-16T18:24:46.925Z"
-  },
-  {
-   "id": "x2122300337419956642",
-   "kind": "x",
-   "g": "onenonly",
-   "cat": "event",
-   "t": "",
-   "author": "onenonly_tokyo",
-   "date": "2026-11-16",
-   "url": "https://x.com/onenonly_tokyo/status/2122300337419956642",
-   "seen": "2026-11-16T18:24:46.925Z"
-  },
-  {
-   "id": "x2122300296550592977",
-   "kind": "x",
-   "g": "onenonly",
-   "cat": "event",
-   "t": "",
-   "author": "onenonly_tokyo",
-   "date": "2026-11-16",
-   "url": "https://x.com/onenonly_tokyo/status/2122300296550592977",
-   "seen": "2026-11-16T18:24:46.925Z"
-  },
-  {
-   "id": "x2122300256977289580",
-   "kind": "x",
-   "g": "onenonly",
-   "cat": "event",
-   "t": "",
-   "author": "onenonly_tokyo",
-   "date": "2026-11-16",
-   "url": "https://x.com/onenonly_tokyo/status/2122300256977289580",
-   "seen": "2026-11-16T18:24:46.925Z"
-  },
-  {
-   "id": "n9096520-sakurashimeji",
-   "kind": "news",
-   "g": "sakurashimeji",
-   "cat": "event",
-   "t": "11月23日(月・祝)開催 Sakurashimeji FREE LIVE TOUR 2026『あなたの声になれたら』@神奈川県・アリオ橋本1F屋外イベント広場のお知らせ",
-   "date": "2026-11-16",
-   "url": "https://ebidan.jp/news/detail/9096520",
-   "seen": "2026-11-16T07:54:36.829Z"
-  },
-  {
-   "id": "n21128089-onenonly",
-   "kind": "news",
-   "g": "onenonly",
-   "cat": "event",
-   "t": "「Drip Drop」先行配信記念！SNSシェア＆「MEGA GOLDEN」バンドルプレオーダーキャンペーン開催！",
-   "date": "2026-11-16",
-   "url": "https://ebidan.jp/news/detail/21128089",
-   "seen": "2026-11-15T15:51:36.781Z"
-  },
-  {
-   "id": "n21127614-milk",
-   "kind": "news",
-   "g": "milk",
-   "cat": "goods",
-   "t": "M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」オフィシャルグッズ＆生写真セット 【11/21(土)、22(日)神奈川・ぴあアリーナMM公演】会場販売＆整理券配布のお知らせ",
-   "date": "2026-11-16",
-   "url": "https://ebidan.jp/news/detail/21127614",
-   "seen": "2026-11-16T18:24:34.805Z"
-  },
-  {
-   "id": "n21127580-buddiis",
-   "kind": "news",
-   "g": "buddiis",
-   "cat": "goods",
-   "t": "高尾楓弥 1st写真集「花楓弥」発売記念イベント 一般先着販売決定！",
-   "date": "2026-11-16",
-   "url": "https://ebidan.jp/news/detail/21127580",
-   "seen": "2026-11-16T07:54:36.829Z"
-  },
-  {
-   "id": "n21127541-milk",
-   "kind": "news",
-   "g": "milk",
-   "cat": "event",
-   "t": "【EBiDAN】TBS系『CDTVライブ！ライブ！』出演決定！",
-   "date": "2026-11-16",
-   "url": "https://ebidan.jp/news/detail/21127541",
-   "seen": "2026-11-16T18:24:34.805Z"
-  },
-  {
-   "id": "n1110266-chotokkyu",
-   "kind": "news",
-   "g": "chotokkyu",
-   "cat": "event",
-   "t": "超特急「BULLET TRAIN 1st DOME LIVE Signal」チケットトレード情報",
-   "date": "2026-11-16",
-   "url": "https://ebidan.jp/news/detail/1110266",
-   "seen": "2026-11-16T18:24:34.805Z"
-  },
-  {
-   "id": "n1110265-chotokkyu",
-   "kind": "news",
-   "g": "chotokkyu",
-   "cat": "goods",
-   "t": "超特急『BULLET TRAIN 1st DOME LIVE Signal』オフィシャルグッズ＆生写真セット 【11/25 (水)、26(木)東京ドーム公演】会場販売＆整理券抽選のお知らせ",
-   "date": "2026-11-16",
-   "url": "https://ebidan.jp/news/detail/1110265",
-   "seen": "2026-11-16T18:24:34.805Z"
-  },
-  {
-   "id": "n1110264-chotokkyu",
-   "kind": "news",
-   "g": "chotokkyu",
-   "cat": "goods",
-   "t": "超特急 presents『トンチキランド2〜エトランス・フィーバー〜』 販売グッズ、ノベルティー、Photomaticフレーム、オンライングッズ販売、会場限定特典付きCD予約受付・現地販売詳細決定！",
-   "date": "2026-11-16",
-   "url": "https://ebidan.jp/news/detail/1110264",
-   "seen": "2026-11-16T07:54:36.829Z"
-  },
-  {
-   "id": "n1110261-chotokkyu",
-   "kind": "news",
-   "g": "chotokkyu",
-   "cat": "event",
-   "t": "「BULLET TRAIN 1st DOME LIVE Signal」チケットトレード情報",
-   "date": "2026-11-16",
-   "url": "https://ebidan.jp/news/detail/1110261",
    "seen": "2026-11-16T18:24:34.805Z"
   },
   {
